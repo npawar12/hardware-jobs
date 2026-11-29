@@ -958,6 +958,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | ASIC/SoC Design Engineer | Nov 29 |
 | Meta | GFX/Display IP Digital Design Engineer | Nov 27 |
 | Meta | ASIC Engineer, Performance Architecture and Modeling (University Grad) | Nov 26 |
 | Hudson River Trading | Hardware Design Engineer - 2027 Grads | Nov 26 |
