@@ -958,6 +958,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Meta | ASIC Engineer, Performance Architecture and Modeling (University Grad) | Nov 30 |
+| Teradyne | Jr. FPGA Developer (Compute Test, North Reading) | Nov 30 |
+| Teradyne | Hardware Design Verification Engineer (MLTP, North Reading) | Nov 30 |
+| Teradyne | Senior Hardware Engineer - High Speed Instrumentation (Teradyne, North Reading) | Nov 30 |
 | AMD | ASIC/SoC Design Engineer | Nov 29 |
 | Meta | GFX/Display IP Digital Design Engineer | Nov 27 |
 | Meta | ASIC Engineer, Performance Architecture and Modeling (University Grad) | Nov 26 |
