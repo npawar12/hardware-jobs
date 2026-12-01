@@ -639,7 +639,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Teledyne | Senior Electrical Engineer – Digital Hardware & FPGA Design | US - Wilsonville, OR | Early Career | 🔒 | <!--Jul 27-->126d |
 | Amazon | Sr. Physical Design Engineer, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10485342/sr-physical-design-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 27-->126d |
 | Lightmatter | Sr. Design for Test (DFT) Engineer | Toronto, Cananda | Early Career | <a href="https://boards.greenhouse.io/lightmatter/jobs/5369459008?gh_jid=5369459008"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 27-->126d |
-| Amazon | Sr. Engineer, Silicon Validation , Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10484162/sr-engineer-silicon-validation-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 26-->127d |
+| Amazon | Sr. Engineer, Silicon Validation , Annapurna Labs | US, CA, Cupertino | Early Career | 🔒 | <!--Jul 26-->127d |
 | Amazon | Satellite Hardware Engineer, Bus Structures | US, WA, Redmond | Early Career | 🔒 | <!--Jul 24-->129d |
 | Cisco | Engineering Lab IT and Automation Hardware Engineer (Onsite) | San Jose, California, US | Early Career | 🔒 | <!--Jul 24-->129d |
 | ↳ | Electro-Optical Interconnect Packaging Development Hardware Engineer (Onsite) | San Jose, California, US | Early Career | 🔒 | <!--Jul 24-->129d |
