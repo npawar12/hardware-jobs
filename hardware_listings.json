@@ -8521,5 +8521,23 @@
     "url": "https://www.amazon.jobs/en/jobs/10616056/power-control-design-engineer-omhs-hardware-design",
     "board": "amazon",
     "date_added": "2026-11-27"
+  },
+  {
+    "company": "Cisco",
+    "role": "ASIC Physical Design Developer",
+    "location": "Vancouver, British Columbia, Canada",
+    "type": "Early Career",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/ASIC-Physical-Design-Developer_2031276",
+    "board": "workday_cisco",
+    "date_added": "2026-12-01"
+  },
+  {
+    "company": "Amazon",
+    "role": "DFT Engineer, Amazon Leo",
+    "location": "US, TX, Austin",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10617912/dft-engineer-amazon-leo",
+    "board": "amazon",
+    "date_added": "2026-12-01"
   }
 ]
