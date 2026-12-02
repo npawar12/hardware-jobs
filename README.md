@@ -18,7 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
-| Cisco | ASIC Physical Design Developer | Vancouver, British Columbia, Canada | Early Career | <a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/ASIC-Physical-Design-Developer_2031276"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 1-->1d |
+| Cisco | ASIC Physical Design Developer | Vancouver, British Columbia, Canada | Early Career | 🔒 | <!--Dec 1-->1d |
 | Amazon | DFT Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10617912/dft-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 1-->1d |
 | Amazon | Power&Control Design engineer, OMHS Hardware Design | US, GA, Atlanta | Early Career | <a href="https://www.amazon.jobs/en/jobs/10616056/power-control-design-engineer-omhs-hardware-design"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 27-->5d |
 | SambaNova | Design Verification Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Summer 2027 Intern | <a href="https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 25-->7d |
@@ -271,7 +271,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | PCIe Design Verification Intern - Spring 2027 | US, CA, Santa Clara | Spring 2027 Intern | 🔒 | <!--Oct 6-->57d |
 | ↳ | PCIe Design Verification Intern - Summer 2027 | US, TX, Austin | Summer 2027 Intern | 🔒 | <!--Oct 6-->57d |
 | Amazon | ASIC Design Engineer, Satellite Communication | US, CA, San Diego | Early Career | <a href="https://www.amazon.jobs/en/jobs/10570952/asic-design-engineer-satellite-communication"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 6-->57d |
-| ↳ | Satellite Hardware Engineer, Bus Structures | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10570897/satellite-hardware-engineer-bus-structures"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 6-->57d |
+| ↳ | Satellite Hardware Engineer, Bus Structures | US, WA, Redmond | Early Career | 🔒 | <!--Oct 6-->57d |
 | Cirrus Logic | Digital Design Engineer (FF - 64000927) | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/61ae5eb1-94c8-4aba-9f2a-7968facbf18e"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 6-->57d |
 | Renesas | Design Verification Intern | Duluth, GEORGIA | Summer 2027 Intern | <a href="https://api.smartrecruiters.com/v1/companies/RenesasElectronics/postings/744000153770924"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 6-->57d |
 | Cisco | Signal/Power Integrity Hardware Engineer (Onsite) | San Jose, California, US | Early Career | 🔒 | <!--Oct 6-->57d |
@@ -355,7 +355,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | IC Verification Engineer | USA-California-San Jose-1320 Ridder Park Drive | Early Career | 🔒 | <!--Sep 21-->72d |
 | Micron | Intern – DRAM Technology Physical Design and Block-Level PPA Optimization | Boise, ID - Main Site | Summer 2027 Intern | 🔒 | <!--Sep 21-->72d |
 | Cirrus Logic | Post Silicon Validation Engineer – New College Graduate | Austin, Texas | New Grad | <a href="https://jobs.eu.lever.co/cirrus/b4334931-aee2-40d9-a82e-ae6fb644cab0"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 21-->72d |
-| Amazon | Sr. Design Verification Engineer, Power DVT Team  | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10552615/sr-design-verification-engineer-power-dvt-team"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 21-->72d |
+| Amazon | Sr. Design Verification Engineer, Power DVT Team  | US, WA, Redmond | Early Career | 🔒 | <!--Sep 21-->72d |
 | Allegro MicroSystems | Mixed Signal Design Verification Engineer | Manchester, NH | Early Career | 🔒 | <!--Sep 20-->73d |
 | NVIDIA | Senior DFT Methodology Engineer | US, CA, Santa Clara | Early Career | 🔒 | <!--Sep 18-->75d |
 | Ciena | Hardware Engineer, Power Design, onsite Kanata | Ottawa | Early Career | 🔒 | <!--Sep 18-->75d |
@@ -459,7 +459,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Amazon | Cloud Hardware Development Engineer , Network Product Development  | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10522481/cloud-hardware-development-engineer-network-product-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 31-->93d |
 | Broadcom | ASIC Verification Engineer | USA-CA Irvine Alton Parkway Bldg 2 | Early Career | 🔒 | <!--Aug 28-->96d |
 | Amazon | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10519874/design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 28-->96d |
-| ↳ | DFT Engineer, Amazon Leo | US, CA, San Diego | Early Career | <a href="https://www.amazon.jobs/en/jobs/10520831/dft-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 28-->96d |
+| ↳ | DFT Engineer, Amazon Leo | US, CA, San Diego | Early Career | 🔒 | <!--Aug 28-->96d |
 | Cisco | ASIC Engineer | San Jose, California, US | Early Career | 🔒 | <!--Aug 28-->96d |
 | Cisco | ASIC Test Development Engineer | San Jose, California, US | Early Career | 🔒 | <!--Aug 28-->96d |
 | Amazon | ASIC Engineer Intern, Annapurna Labs - 2027 | US, CA, Cupertino | Summer 2027 Intern | <a href="https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 28-->96d |
@@ -1149,7 +1149,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Microsoft | Design Verification Engineer | Mountain View, CA | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393556962661?utm_source=linkedin&domain=microsoft.com&src=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 23-->70d |
 | Meta | Silicon Engineer | Sunnyvale, CA | Early Career | <a href="https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000001iQPUAY&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1061685746738012%2F%3Frx_campaign%3DLinkedin1%26rx_ch%3Dconnector%26rx_group%3D126320%26rx_id%3D7df4f4f0-b6a2-11f1-9f16-058ec36d87d0%26rx_job%3Da1KiE0000001iQPUAY%26rx_medium%3Dpost%26rx_r%3Dnone%26rx_source%3DLinkedin%26rx_vp%3Dslots%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3DLIpaid"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 23-->70d |
 | ↳ | Silicon Engineer | Austin, TX | Early Career | <a href="https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000001iQPUAY_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1061685746738012%2F%3Frx_campaign%3DLinkedin1%26rx_ch%3Dconnector%26rx_group%3D126320%26rx_id%3D7df516bf-b6a2-11f1-9fb5-058ec36d87d0%26rx_job%3Da1KiE0000001iQPUAY_1001%26rx_medium%3Dpost%26rx_r%3Dnone%26rx_source%3DLinkedin%26rx_vp%3Dslots%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3DLIpaid"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 23-->70d |
-| Keysight | R&D Hardware Engineer, Intern | Santa Rosa, CA | Summer 2027 Intern | <a href="https://jobs.keysight.com/external/jobs/54326?lang=en-us&iis=LinkedIn&iisn=Linkedin&mode=apply"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 23-->70d |
+| Keysight | R&D Hardware Engineer, Intern | Santa Rosa, CA | Summer 2027 Intern | 🔒 | <!--Sep 23-->70d |
 | AMD | CPU Verification Engineer | Fort Collins, CO | Early Career | <a href="https://careers.amd.com/jobs/91246?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 22-->71d |
 | Microsoft | Fabric IP Designer | Raleigh, NC | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557000726?utm_source=linkedin&domain=microsoft.com&src=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 22-->71d |
 | AMD | Graphics & AI Processor Design Engineer | Austin, TX | Early Career | 🔒 | <!--Sep 21-->72d |
@@ -1373,7 +1373,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Logic Design Engineer | Santa Clara, CA | Early Career | 🔒 | <!--Jul 25-->130d |
 | Teradyne | Hardware Verification Engineer | Agoura Hills, CA | Early Career | 🔒 | <!--Jul 25-->130d |
 | Siemens EDA | Product Engineer - Tessent Design for Test (DFT) | Wilsonville, OR | Early Career | <a href="https://jobs.siemens.com/externaljobs/JobDetail/486699?source=LinkedIn&sourceType=PREMIUM_POST_SITE"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 25-->130d |
-| AMD | Sr. Design Verification Engineer | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/87386?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 24-->131d |
+| AMD | Sr. Design Verification Engineer | Santa Clara, CA | Early Career | 🔒 | <!--Jul 24-->131d |
 | ↳ | Sr. Silicon Design Engineer: Hardware-Software Co-Design | Bellevue, WA | Early Career | 🔒 | <!--Jul 24-->131d |
 | Google | RTL Design and Integration Engineer | Sunnyvale, CA | Early Career | <a href="https://careers.google.com/jobs/results/91632461594665670-rtl-design-and-integration-engineer/?src=Online/LinkedIn/linkedin_us&utm_source=linkedin&utm_medium=jobposting&utm_campaign=contract"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 24-->131d |
 | Microsoft | Senior Fabric Design Verification Engineer | Hillsboro, OR | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393556941620?utm_source=linkedin&domain=microsoft.com&src=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 24-->131d |
