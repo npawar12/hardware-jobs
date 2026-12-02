@@ -960,6 +960,9 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | ASIC Design Engineer - Networking/ DPU/ AI Systems | Dec 2 |
+| AMD | CPU RTL Design Engineer | Dec 2 |
+| Teradyne | Senior Hardware Engineer - High-Speed Instrumentation (Teradyne, North Reading) | Dec 2 |
 | Meta | ASIC Engineer, Performance Architecture and Modeling (University Grad) | Nov 30 |
 | Teradyne | Jr. FPGA Developer (Compute Test, North Reading) | Nov 30 |
 | Teradyne | Hardware Design Verification Engineer (MLTP, North Reading) | Nov 30 |
