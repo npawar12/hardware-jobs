@@ -4660,5 +4660,41 @@
     "url": "",
     "board": "linkedin",
     "date_added": "2026-12-02"
+  },
+  {
+    "company": "AMD",
+    "role": "Senior Silicon Design Engineer.",
+    "location": "Austin, TX",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/103256?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "Google",
+    "role": "Physical Design Engineer, 3D Technology",
+    "location": "Sunnyvale, CA",
+    "type": "Early Career",
+    "url": "https://careers.google.com/jobs/results/75023579590075078-physical-design-engineer/?src=Online/LinkedIn/linkedin_us&utm_source=linkedin&utm_medium=jobposting&utm_campaign=contract",
+    "board": "linkedin",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "Microsoft",
+    "role": "Senior Silicon Engineer",
+    "location": "Santa Clara, CA",
+    "type": "Early Career",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557098704?utm_source=linkedin&domain=microsoft.com&source=linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "IBM",
+    "role": "Entry Level Hardware Developer 2027 -Poughkeepsie, NY",
+    "location": "Poughkeepsie, AR",
+    "type": "Early Career",
+    "url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=130784&source=SN_LinkedIn",
+    "board": "linkedin",
+    "date_added": "2026-12-03"
   }
 ]

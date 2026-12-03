@@ -960,6 +960,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | Senior Silicon Design Engineer. | Dec 3 |
+| Google | Physical Design Engineer, 3D Technology | Dec 3 |
+| Microsoft | Senior Silicon Engineer | Dec 3 |
+| IBM | Entry Level Hardware Developer 2027 -Poughkeepsie, NY | Dec 3 |
 | AMD | ASIC Design Engineer - Networking/ DPU/ AI Systems | Dec 2 |
 | AMD | CPU RTL Design Engineer | Dec 2 |
 | Teradyne | Senior Hardware Engineer - High-Speed Instrumentation (Teradyne, North Reading) | Dec 2 |
