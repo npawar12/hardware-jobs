@@ -8539,5 +8539,50 @@
     "url": "https://www.amazon.jobs/en/jobs/10617912/dft-engineer-amazon-leo",
     "board": "amazon",
     "date_added": "2026-12-01"
+  },
+  {
+    "company": "Astera Labs",
+    "role": "Senior Design Verification Engineer (AI Fabric)",
+    "location": "San Jose, California, United States",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4754841005",
+    "board": "greenhouse_asteralabs",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "Hyannis Port Research",
+    "role": "FPGA Design & Verification Engineer I",
+    "location": "Needham, MA",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003",
+    "board": "greenhouse_hyannisportresearch",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "Amazon",
+    "role": "HW DV Engineer, Silicon Validation, Annapurna Labs",
+    "location": "US, CA, Cupertino",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10619170/hw-dv-engineer-silicon-validation-annapurna-labs",
+    "board": "amazon",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "Amazon",
+    "role": "Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team",
+    "location": "US, WA, Redmond",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10619492/hardware-development-engineer-amazon-leo-customer-terminal-hardware-team",
+    "board": "amazon",
+    "date_added": "2026-12-03"
+  },
+  {
+    "company": "Amazon",
+    "role": "Senior FPGA Engineer, Wireless Test & Emulation Platforms, Amazon Leo MAC - KMM/RTI",
+    "location": "US, CA, Sunnyvale",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10619659/senior-fpga-engineer-wireless-test-emulation-platforms-amazon-leo-mac-kmm-rti",
+    "board": "amazon",
+    "date_added": "2026-12-03"
   }
 ]

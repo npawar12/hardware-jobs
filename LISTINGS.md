@@ -6,6 +6,11 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Astera Labs | Senior Design Verification Engineer (AI Fabric) | Dec 3 |
+| Hyannis Port Research | FPGA Design & Verification Engineer I | Dec 3 |
+| Amazon | HW DV Engineer, Silicon Validation, Annapurna Labs | Dec 3 |
+| Amazon | Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | Dec 3 |
+| Amazon | Senior FPGA Engineer, Wireless Test & Emulation Platforms, Amazon Leo MAC - KMM/RTI | Dec 3 |
 | Cisco | ASIC Physical Design Developer | Dec 1 |
 | Amazon | DFT Engineer, Amazon Leo | Dec 1 |
 | Amazon | Power&Control Design engineer, OMHS Hardware Design | Nov 27 |
