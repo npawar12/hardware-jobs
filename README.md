@@ -167,7 +167,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Altera | IP Design Intern | Toronto, Ontario, Canada | Summer 2027 Intern | 🔒 | <!--Oct 27-->37d |
 | Microchip | SoC Design Engineer | Canada - Burnaby | Early Career | <a href="https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/Canada---Burnaby/SoC-Design-Engineer_R4486-26"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 27-->37d |
 | Cirrus Logic | DFT Engineer (CE-64000845) | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/1e08ea33-955c-48dc-8000-255cfc739492"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 27-->37d |
-| ↳ | Senior Platform Development Engineer — Silicon Validation Tools & Infrastructure | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/9623b5fc-cacc-4be6-b2b3-4dbd31b988e2"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 27-->37d |
+| ↳ | Senior Platform Development Engineer — Silicon Validation Tools & Infrastructure | Austin, Texas | Early Career | 🔒 | <!--Oct 27-->37d |
 | Broadcom | Senior Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Oct 27-->37d |
 | Altera | FPGA IP Software Development Engineer | San Jose, California, United States | Early Career | 🔒 | <!--Oct 27-->37d |
 | Amazon | Satellite Hardware Engineer, Bus Structures | US, WA, Redmond | Early Career | 🔒 | <!--Oct 27-->37d |
@@ -226,7 +226,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Teledyne | FPGA Design Engineer | US - Tucson, AZ | Early Career | 🔒 | <!--Oct 15-->49d |
 | Cisco | ASIC Design Engineer I (Intern) - United States | San Jose, California, US | Summer 2027 Intern | 🔒 | <!--Oct 14-->50d |
 | Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Oct 14-->50d |
-| ↳ | Hardware Development Engineer, Antenna | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10579295/hardware-development-engineer-antenna"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->50d |
+| ↳ | Hardware Development Engineer, Antenna | US, WA, Redmond | Early Career | 🔒 | <!--Oct 14-->50d |
 | Zoox | Hardware Engineer - Test Development | Foster City, CA | Early Career | <a href="https://jobs.lever.co/zoox/a90cfd71-9434-4013-adf1-85111e5ce65f"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->50d |
 | OpenAI | SoC Engineer | San Francisco | Early Career | <a href="https://jobs.ashbyhq.com/openai/e8e7fd72-bc4e-4717-8a67-81e4798372c7"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->50d |
 | Tenstorrent | Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada) | Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->50d |
@@ -449,7 +449,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Texas Instruments | Design Verification Engineering Intern - Bachelors | Dallas, TX, United States | Summer 2027 Intern | 🔒 | <!--Sep 2-->92d |
 | ↳ | Digital IC Design Engineering Intern - Bachelors | Dallas, TX, United States | Summer 2027 Intern | 🔒 | <!--Sep 2-->92d |
 | ↳ | Career Accelerator Program - Digital Design Engineer - Bachelors | United States | Early Career | 🔒 | <!--Sep 2-->92d |
-| Amazon | FPGA Engineer, Antenna Calibration, Amazon Leo | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10501126/fpga-engineer-antenna-calibration-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 2-->92d |
+| Amazon | FPGA Engineer, Antenna Calibration, Amazon Leo | US, WA, Redmond | Early Career | 🔒 | <!--Sep 2-->92d |
 | Cisco | ASIC Engineer | San Jose, California, US | Early Career | 🔒 | <!--Sep 2-->92d |
 | Altera | Place and Route Design Automation Engineer | Toronto, Ontario, Canada | Early Career | 🔒 | <!--Sep 1-->93d |
 | Amazon | Hardware Development Engineer, Launch Vehicle Integration - Electrical Engineering | US, WA, Redmond | Early Career | 🔒 | <!--Sep 1-->93d |
@@ -583,7 +583,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Senior Physical Design Engineer (CPU) | US, Oregon, Hillsboro | Early Career | 🔒 | <!--Aug 7-->118d |
 | NVIDIA | Networking Verification Engineer | US, TX, Austin | Early Career | 🔒 | <!--Aug 6-->119d |
 | Marvell | Senior Verification Engineer — Next-Generation Network Switch IPs | Santa Clara, CA | Early Career | 🔒 | <!--Aug 6-->119d |
-| Amazon | Aerospace Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10495308/aerospace-hardware-development-engineer-amazon-leo-customer-terminal-hardware-team"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 6-->119d |
+| Amazon | Aerospace Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | US, WA, Redmond | Early Career | 🔒 | <!--Aug 6-->119d |
 | Micron | Senior Engineer - HBM Design for Test (DFT) | Richardson, TX | Early Career | 🔒 | <!--Aug 6-->119d |
 | Altera | Timing Engineer | San Jose, California, United States | Early Career | 🔒 | <!--Aug 6-->119d |
 | NVIDIA | Hardware Test Engineer - Silicon Validation | US, CA, Santa Clara | Early Career | 🔒 | <!--Aug 6-->119d |
@@ -1074,7 +1074,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Teradyne | Product Verification Engineer - Optical (Teradyne, North Reading, MA) | North Reading, MA | Early Career | 🔒 | <!--Oct 23-->41d |
 | ↳ | RF Test and Verification Engineer (Compute Test, North Reading) | North Reading, MA | Early Career | 🔒 | <!--Oct 23-->41d |
 | MACOM | Hardware Engineer - Intern | Newport Beach, CA | Summer 2027 Intern | <a href="https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/3787?c=macomtech&source=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 23-->41d |
-| AMD | CPU Core RTL Design Engineer | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/93875?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->42d |
+| AMD | CPU Core RTL Design Engineer | Austin, TX | Early Career | 🔒 | <!--Oct 22-->42d |
 | Microsoft | Logic Design Engineer | Raleigh, NC | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557043617?utm_source=linkedin&domain=microsoft.com&src=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->42d |
 | Meta | ASIC Design Engineer Intern | Austin, TX | Summer 2027 Intern | <a href="https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000002bt7UAA_1001&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1406976394946562%2F%3Frx_campaign%3DLinkedin1%26rx_ch%3Dconnector%26rx_group%3D126320%26rx_id%3D375b179a-cd6c-11f1-b31e-dbfbf6d581b9%26rx_job%3Da1KiE0000002bt7UAA_1001%26rx_medium%3Dpost%26rx_r%3Dnone%26rx_source%3DLinkedin%26rx_vp%3Dslots%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3DLIpaid"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->42d |
 | Siemens EDA | FPGA Prototyping Debug and Runtime Infrastructure Development Engineer | Wilsonville, OR | Early Career | <a href="https://jobs.siemens.com/externaljobs/JobDetail/526637?source=LinkedIn&sourceType=PREMIUM_POST_SITE"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->42d |
