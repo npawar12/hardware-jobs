@@ -6,6 +6,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Ambiq | Verification Engineer Summer Intern | Dec 4 |
+| Amazon | Aerospace Hardware Engineer, Prime Air, Prime Air | Dec 4 |
 | Astera Labs | Senior DFT Engineer | Dec 4 |
 | OpenAI | Hardware Design Engineer, AI for Chip Design | Dec 4 |
 | Astera Labs | Senior Design Verification Engineer (AI Fabric) | Dec 3 |
