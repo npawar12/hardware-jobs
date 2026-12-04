@@ -8584,5 +8584,23 @@
     "url": "https://www.amazon.jobs/en/jobs/10619659/senior-fpga-engineer-wireless-test-emulation-platforms-amazon-leo-mac-kmm-rti",
     "board": "amazon",
     "date_added": "2026-12-03"
+  },
+  {
+    "company": "Astera Labs",
+    "role": "Senior DFT Engineer",
+    "location": "San Jose, California, United States",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760207005",
+    "board": "greenhouse_asteralabs",
+    "date_added": "2026-12-04"
+  },
+  {
+    "company": "OpenAI",
+    "role": "Hardware Design Engineer, AI for Chip Design",
+    "location": "San Francisco",
+    "type": "Early Career",
+    "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
+    "board": "ashby_openai",
+    "date_added": "2026-12-04"
   }
 ]

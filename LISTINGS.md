@@ -6,6 +6,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Astera Labs | Senior DFT Engineer | Dec 4 |
+| OpenAI | Hardware Design Engineer, AI for Chip Design | Dec 4 |
 | Astera Labs | Senior Design Verification Engineer (AI Fabric) | Dec 3 |
 | Hyannis Port Research | FPGA Design & Verification Engineer I | Dec 3 |
 | Amazon | HW DV Engineer, Silicon Validation, Annapurna Labs | Dec 3 |
