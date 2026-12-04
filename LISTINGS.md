@@ -967,6 +967,13 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | Senior Silicon Validation & Product Development Engineer | Dec 4 |
+| AMD | Design Verification Engineer, Infinity Fabric and Chiplet Interconnect | Dec 4 |
+| Microsoft | Physical Design Engineer (CAD) | Dec 4 |
+| Meta | ASIC Engineer, Implementation - CAD | Dec 4 |
+| Synopsys | Summer 2027: ASIC/SoC RTL Design Internship | Dec 4 |
+| Infineon | Graduate- Senior Engineer Digital IC Design | Dec 4 |
+| SiMa.ai | VLSI CAD and Design Methodologies Intern (AI2569) | Dec 4 |
 | AMD | Senior Silicon Design Engineer. | Dec 3 |
 | Google | Physical Design Engineer, 3D Technology | Dec 3 |
 | Microsoft | Senior Silicon Engineer | Dec 3 |
