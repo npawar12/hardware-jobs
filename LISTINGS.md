@@ -972,6 +972,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Microsoft | Senior Silicon Engineer | Dec 5 |
+| Rambus | Mixed Signal EMIR Intern | Dec 5 |
 | AMD | Senior Silicon Validation & Product Development Engineer | Dec 4 |
 | AMD | Design Verification Engineer, Infinity Fabric and Chiplet Interconnect | Dec 4 |
 | Microsoft | Physical Design Engineer (CAD) | Dec 4 |

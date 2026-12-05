@@ -988,6 +988,8 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START linkedin -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Microsoft | Senior Silicon Engineer | Mountain View, CA | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557109860?utm_source=linkedin&domain=microsoft.com&source=linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 5-->0d |
+| Rambus | Mixed Signal EMIR Intern | Morrisville, NC | Summer 2027 Intern | <a href="https://careers-rambus.icims.com/jobs/23124/mixed-signal-emir-intern/job?mode=apply&iis=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 5-->0d |
 | AMD | Senior Silicon Validation & Product Development Engineer | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/97984?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->1d |
 | ↳ | Design Verification Engineer, Infinity Fabric and Chiplet Interconnect | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/86676?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->1d |
 | Microsoft | Physical Design Engineer (CAD) | Hillsboro, OR | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557076429?utm_source=linkedin&domain=microsoft.com&source=linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->1d |
