@@ -8620,5 +8620,23 @@
     "url": "https://www.amazon.jobs/en/jobs/10621276/aerospace-hardware-engineer-prime-air-prime-air",
     "board": "amazon",
     "date_added": "2026-12-04"
+  },
+  {
+    "company": "Astera Labs",
+    "role": "Senior Digital Design Engineer (AI Fabric)   ",
+    "location": "San Jose, California, United States",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4754849005",
+    "board": "greenhouse_asteralabs",
+    "date_added": "2026-12-04"
+  },
+  {
+    "company": "Tenstorrent",
+    "role": "Power Engineer \u2014 SoC Physical Design",
+    "location": "Santa Clara, California, United States",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5316935007",
+    "board": "greenhouse_tenstorrent",
+    "date_added": "2026-12-04"
   }
 ]

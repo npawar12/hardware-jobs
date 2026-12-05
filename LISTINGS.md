@@ -6,6 +6,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Astera Labs | Senior Digital Design Engineer (AI Fabric) | Dec 4 |
+| Tenstorrent | Power Engineer — SoC Physical Design | Dec 4 |
 | Ambiq | Verification Engineer Summer Intern | Dec 4 |
 | Amazon | Aerospace Hardware Engineer, Prime Air, Prime Air | Dec 4 |
 | Astera Labs | Senior DFT Engineer | Dec 4 |
