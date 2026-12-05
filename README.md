@@ -520,7 +520,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | NVIDIA | Senior ASIC Design Engineer | US, CA, Santa Clara | Early Career | 🔒 | <!--Aug 20-->106d |
 | NVIDIA | Senior ASIC Verification Engineer | US, CA, Santa Clara | Early Career | 🔒 | <!--Aug 20-->106d |
 | Analog Devices | Associate Digital Design Engineer | US, CA, San Jose, Rio Robles | Early Career | 🔒 | <!--Aug 20-->106d |
-| Amazon | Senior HW Dev Engineer-Payload, Hardware Development | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10507484/senior-hw-dev-engineer-payload-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 19-->107d |
+| Amazon | Senior HW Dev Engineer-Payload, Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 19-->107d |
 | Amazon | Quantum Hardware Engineer, Amazon's Center for Quantum Computing, Device Team | US, CA, Pasadena | Early Career | 🔒 | <!--Aug 19-->107d |
 | Amazon | HW Dev Engineer I - Payload, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 19-->107d |
 | ↳ | HW Dev Engineer I - Payload, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 19-->107d |
