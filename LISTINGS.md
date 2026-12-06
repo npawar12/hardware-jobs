@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Intel | PROM Logic Design Engineer | Dec 6 |
 | Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | Dec 5 |
 | Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | Dec 5 |
 | Astera Labs | Senior Digital Design Engineer (AI Fabric) | Dec 4 |
