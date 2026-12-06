@@ -974,6 +974,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Synopsys | Applications Engineering, Sr Engineer -  FPGA | Dec 6 |
 | Microsoft | Senior Silicon Engineer | Dec 5 |
 | Rambus | Mixed Signal EMIR Intern | Dec 5 |
 | AMD | Senior Silicon Validation & Product Development Engineer | Dec 4 |
