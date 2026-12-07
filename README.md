@@ -19,9 +19,9 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
 | Amazon | Senior Cloud Hardware Development Engineer, Network Product Development | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10621677/senior-cloud-hardware-development-engineer-network-product-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 6-->0d |
-| Intel | PROM Logic Design Engineer | US, Texas, Austin | Early Career | <a href="https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/PROM-Logic-Design-Engineer_JR0289620"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 6-->0d |
+| Intel | PROM Logic Design Engineer | US, Texas, Austin | Early Career | 🔒 | <!--Dec 6-->0d |
 | Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 5-->1d |
-| Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 5-->1d |
+| Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 5-->1d |
 | Astera Labs | Senior Digital Design Engineer (AI Fabric)    | San Jose, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/asteralabs/jobs/4754849005"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->2d |
 | Tenstorrent | Power Engineer — SoC Physical Design | Santa Clara, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/tenstorrent/jobs/5316935007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->2d |
 | Ambiq | Verification Engineer Summer Intern | Austin, Texas, United States | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->2d |
