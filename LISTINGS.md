@@ -976,6 +976,15 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | Senior FPGA Prototyping Engineer | Dec 7 |
+| AMD | Senior Engineer, SoC Emulation & Prototyping | Dec 7 |
+| AMD | CPU Design Performance Engineer | Dec 7 |
+| AMD | Senior Hardware Design Engineer | Dec 7 |
+| Meta | Digital Design Engineer, SoC Chassis | Dec 7 |
+| Meta | Research Intern — Neural Network Training and Hardware–Software Co-Design | Dec 7 |
+| IBM | Hardware and Systems Developer Intern 2027 -New York | Dec 7 |
+| IBM | Hardware and Systems Developer Intern 2027 -New York | Dec 7 |
+| Synopsys | Summer 2027: R&D Engineer Intern - FPGA Logic Synthesis | Dec 7 |
 | Synopsys | Applications Engineering, Sr Engineer -  FPGA | Dec 6 |
 | Microsoft | Senior Silicon Engineer | Dec 5 |
 | Rambus | Mixed Signal EMIR Intern | Dec 5 |
