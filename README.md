@@ -18,7 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
-| Cisco | ASIC DFT Developer | Vancouver, British Columbia, Canada | Early Career | <a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/ASIC-DFT-Developer_2028202"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 7-->0d |
+| Cisco | ASIC DFT Developer | Vancouver, British Columbia, Canada | Early Career | 🔒 | <!--Dec 7-->0d |
 | Amazon | Senior Cloud Hardware Development Engineer, Network Product Development | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10621677/senior-cloud-hardware-development-engineer-network-product-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 6-->1d |
 | Intel | PROM Logic Design Engineer | US, Texas, Austin | Early Career | 🔒 | <!--Dec 6-->1d |
 | Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 5-->2d |
@@ -516,7 +516,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Samsung Semiconductor | Senior RTL Engineer, IO Die and Interconnect IP | San Jose, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/7887916003"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 21-->108d |
 | Analog Devices | Associate Digital Design Engineer | US, NC, Durham | Early Career | 🔒 | <!--Aug 21-->108d |
 | Amazon | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10509626/senior-hw-dev-engineer-antenna-systems-leo-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 20-->109d |
-| ↳ | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10509620/senior-hw-dev-engineer-antenna-systems-leo-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 20-->109d |
+| ↳ | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 20-->109d |
 | ↳ | Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | US, WA, Redmond | Early Career | 🔒 | <!--Aug 20-->109d |
 | Micron | Intern - HBM SoC RTL Design Engineer | Folsom, CA | Summer 2027 Intern | 🔒 | <!--Aug 20-->109d |
 | Ambarella | DFT Engineer | US Headquarters | Early Career | 🔒 | <!--Aug 20-->109d |
@@ -783,7 +783,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Senior FPGA Development Engineer, Bespoke Solutions | US, VA, Arlington | Early Career | 🔒 | <!--Jul 11-->149d |
 | ↳ | ASIC Engineer, Annapurna Labs | US, TX, Austin | Early Career | 🔒 | <!--Jul 11-->149d |
 | ↳ | ASIC Design Engineer I, Satellite Communications | US, CA, San Diego | Early Career | 🔒 | <!--Jul 11-->149d |
-| ↳ | Sr. FPGA Engineer, Direct to Device, Amazon Leo | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10405865/sr-fpga-engineer-direct-to-device-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->149d |
+| ↳ | Sr. FPGA Engineer, Direct to Device, Amazon Leo | US, WA, Redmond | Early Career | 🔒 | <!--Jul 11-->149d |
 | ↳ | Hardware Development Engineer Co-op (FALL) | US, CA, Sunnyvale | Co-op | 🔒 | <!--Jul 11-->149d |
 | ↳ | Senior HW Dev Engineer-Payload, Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Jul 11-->149d |
 | ↳ | Senior Hardware Development Engineer , Customer Terminals | US, WA, Redmond | Early Career | 🔒 | <!--Jul 11-->149d |
@@ -939,8 +939,8 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Belvedere Trading | FPGA Engineer | Chicago, Illinois | Early Career | <a href="https://jobs.lever.co/belvederetrading/67c39285-40b4-436f-9e12-5644f070f46f"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
 | DRW | Senior FPGA Engineer | Chicago, New York | Early Career | <a href="https://job-boards.greenhouse.io/drweng/jobs/7958746"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
 | ↳ | Senior FPGA Engineer (Algo) | Chicago | Early Career | <a href="https://job-boards.greenhouse.io/drweng/jobs/6981628"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
-| Etched | ASIC Timing Engineer | Cupertino, CA | Early Career | <a href="https://job-boards.greenhouse.io/etchedai/jobs/4550342007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
-| ↳ | Physical Design Engineer | Cupertino, CA | Early Career | <a href="https://job-boards.greenhouse.io/etchedai/jobs/4387592007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
+| Etched | ASIC Timing Engineer | Cupertino, CA | Early Career | 🔒 | <!--Jul 10-->150d |
+| ↳ | Physical Design Engineer | Cupertino, CA | Early Career | 🔒 | <!--Jul 10-->150d |
 | IMC Trading | Hardware Engineer | Chicago, United States | Early Career | <a href="https://job-boards.eu.greenhouse.io/imc/jobs/4900419101"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
 | Jane Street | FPGA Engineer | New York, New York, United States | Early Career | <a href="https://job-boards.greenhouse.io/janestreet/jobs/8061011002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
 | ↳ | Hardware Engineer (FPGA/ASIC) | New York, New York, United States | Early Career | <a href="https://job-boards.greenhouse.io/janestreet/jobs/8624440002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->150d |
@@ -1132,7 +1132,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Entry level Hardware Developer - Rochester, MN - 2027 | Rochester, MN | Early Career | 🔒 | <!--Oct 14-->54d |
 | Synopsys | RTL Design and Verification Internship | Austin, TX | Summer 2027 Intern | <a href="https://careers.synopsys.com/job/-/-/44408/101884580864"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->54d |
 | Keysight | R&D Hardware Engineer, Intern | Santa Rosa, CA | Summer 2027 Intern | 🔒 | <!--Oct 14-->54d |
-| ↳ | R&D Hardware Design Engineer, Intern | Santa Rosa, CA | Summer 2027 Intern | <a href="https://jobs.keysight.com/external/jobs/54389?lang=en-us&iis=LinkedIn&iisn=Linkedin&mode=apply"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->54d |
+| ↳ | R&D Hardware Design Engineer, Intern | Santa Rosa, CA | Summer 2027 Intern | 🔒 | <!--Oct 14-->54d |
 | Teradyne | Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) | North Reading, MA | New Grad | 🔒 | <!--Oct 14-->54d |
 | pSemi | Intern, Analog Mixed-Signal ASIC Automation/Characterization - Spring 2026 | Austin, TX | Spring 2026 Intern | 🔒 | <!--Oct 14-->54d |
 | Microsoft | Design Verification Engineer | Raleigh, NC | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557037647?utm_source=linkedin&domain=microsoft.com&src=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 13-->55d |
