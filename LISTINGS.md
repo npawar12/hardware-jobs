@@ -976,6 +976,9 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | CPU RTL Design Engineer | Dec 8 |
+| AMD | Design Verification Engineer  - HBM | Dec 8 |
+| AMD | Silicon Design Engineer: Hardware-Software Co-Design | Dec 8 |
 | AMD | Senior FPGA Prototyping Engineer | Dec 7 |
 | AMD | Senior Engineer, SoC Emulation & Prototyping | Dec 7 |
 | AMD | CPU Design Performance Engineer | Dec 7 |

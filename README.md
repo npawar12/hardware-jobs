@@ -992,6 +992,9 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START linkedin -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| AMD | CPU RTL Design Engineer | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/93223?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
+| ↳ | Design Verification Engineer  - HBM | Boxborough, MA | Early Career | <a href="https://careers.amd.com/jobs/108369?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
+| ↳ | Silicon Design Engineer: Hardware-Software Co-Design | Bellevue, WA | Early Career | <a href="https://careers.amd.com/jobs/108435?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
 | AMD | Senior FPGA Prototyping Engineer | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/88064?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 7-->1d |
 | ↳ | Senior Engineer, SoC Emulation & Prototyping | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/95656?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 7-->1d |
 | ↳ | CPU Design Performance Engineer | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/97349?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 7-->1d |
