@@ -65,7 +65,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Physical Design Engineer | San Jose, California, United States | Early Career | 🔒 | <!--Nov 20-->18d |
 | Lightmatter | Silicon Validation & Test Automation, Intern Summer 2027 | Mountain View, CA | Summer 2027 Intern | <a href="https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 19-->19d |
 | Renesas | Digital Design Engineer Intern | Duluth, GEORGIA | Summer 2027 Intern | <a href="https://api.smartrecruiters.com/v1/companies/RenesasElectronics/postings/744000162544079"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 19-->19d |
-| Amazon | Post-Silicon Systems Validation Engineer I, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 19-->19d |
+| Amazon | Post-Silicon Systems Validation Engineer I, Annapurna Labs | US, TX, Austin | Early Career | 🔒 | <!--Nov 19-->19d |
 | ↳ | Formal Verification Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10608292/formal-verification-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 19-->19d |
 | Amazon | Hardware Development Engineer, AWS Mainstream Compute | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10600448/hardware-development-engineer-aws-mainstream-compute"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 18-->20d |
 | Nokia | Hardware Engineer | United States | Early Career | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41695"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 18-->20d |
@@ -86,7 +86,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | R&D Engineer Physical Design | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Nov 12-->26d |
 | ↳ | R&D Engineer Physical Design | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Nov 12-->26d |
 | Micron | Senior Digital Design Engineer, HBM | Richardson, TX | Early Career | 🔒 | <!--Nov 12-->26d |
-| Amazon | Senior ASIC Cost Analyst, Silicon Operations | US, CA, Sunnyvale | Early Career | <a href="https://www.amazon.jobs/en/jobs/10603913/senior-asic-cost-analyst-silicon-operations"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 12-->26d |
+| Amazon | Senior ASIC Cost Analyst, Silicon Operations | US, CA, Sunnyvale | Early Career | 🔒 | <!--Nov 12-->26d |
 | Micron | DEG, Design Verification | Boise, ID - Main Site | Early Career | 🔒 | <!--Nov 12-->26d |
 | Teledyne | Hardware Design Engineer (Sustaining Engineering ) | Canada - Waterloo, ON | Early Career | 🔒 | <!--Nov 12-->26d |
 | Intel | Design Verification Engineer | US, California, Santa Clara | Early Career | 🔒 | <!--Nov 11-->27d |
@@ -392,7 +392,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | KLA | Sr. FPGA Design Engineer | Milpitas, CA | Early Career | 🔒 | <!--Sep 16-->83d |
 | Amazon | Sr. Post-Silicon Systems Software Validation Engineer, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10549835/sr-post-silicon-systems-software-validation-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 16-->83d |
 | Amazon | Senior HW Development Engineer, Leo Hardware Development | US, CA, San Diego | Early Career | 🔒 | <!--Sep 16-->83d |
-| ↳ | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, CA, San Diego | Early Career | <a href="https://www.amazon.jobs/en/jobs/10547107/senior-hw-dev-engineer-antenna-systems-leo-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 16-->83d |
+| ↳ | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, CA, San Diego | Early Career | 🔒 | <!--Sep 16-->83d |
 | Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Sep 16-->83d |
 | Lightmatter | Silicon, Hardware, & Photonics Engineering - Internship  | Boston, MA; Mountain View, CA | Summer 2027 Intern | <a href="https://boards.greenhouse.io/lightmatter/jobs/5425407008?gh_jid=5425407008"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Sep 16-->83d |
 | Altera | FPGA Development Tools Engineer - Placer | Toronto, Ontario, Canada | Early Career | 🔒 | <!--Sep 15-->84d |
@@ -520,7 +520,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Micron | New College Grad - Engineer - HBM Design for Test (DFT) | Richardson, TX | New Grad | 🔒 | <!--Aug 21-->109d |
 | Samsung Semiconductor | Senior RTL Engineer, IO Die and Interconnect IP | San Jose, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/7887916003"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 21-->109d |
 | Analog Devices | Associate Digital Design Engineer | US, NC, Durham | Early Career | 🔒 | <!--Aug 21-->109d |
-| Amazon | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10509626/senior-hw-dev-engineer-antenna-systems-leo-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 20-->110d |
+| Amazon | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 20-->110d |
 | ↳ | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 20-->110d |
 | ↳ | Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | US, WA, Redmond | Early Career | 🔒 | <!--Aug 20-->110d |
 | Micron | Intern - HBM SoC RTL Design Engineer | Folsom, CA | Summer 2027 Intern | 🔒 | <!--Aug 20-->110d |
@@ -552,7 +552,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Altera | Senior FPGA Circuit Design Engineer | San Jose, California, United States | Early Career | 🔒 | <!--Aug 17-->113d |
 | Amazon | Sr HW Dev Engineer - Payload, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 17-->113d |
 | ↳ | Sr HW Dev Engineer - Payload, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 17-->113d |
-| ↳ | Sr HW Dev Engineer - Payload, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10504295/sr-hw-dev-engineer-payload-amazon-leo-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 17-->113d |
+| ↳ | Sr HW Dev Engineer - Payload, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Aug 17-->113d |
 | Renesas | Digital Design Engineer Intern | Duluth, GEORGIA | Summer 2027 Intern | <a href="https://api.smartrecruiters.com/v1/companies/RenesasElectronics/postings/744000143930119"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 17-->113d |
 | KLA | Electrical Hardware Design Engineer – Mixed-Signal Sensor Systems | Milpitas, CA | Early Career | 🔒 | <!--Aug 17-->113d |
 | NVIDIA | Senior DFT Engineer | US, CA, Santa Clara | Early Career | 🔒 | <!--Aug 17-->113d |
