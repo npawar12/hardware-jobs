@@ -981,6 +981,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | Silicon Design Verification Engineer | Dec 9 |
+| AMD | Design Verification Engineer | Dec 9 |
+| Skyworks | Systems Modeling Summer Internship (May - Aug '27) | Dec 9 |
+| Skyworks | RISC-V Processing Summer Internship (May-Aug '27) | Dec 9 |
 | AMD | CPU RTL Design Engineer | Dec 8 |
 | AMD | Design Verification Engineer  - HBM | Dec 8 |
 | AMD | Silicon Design Engineer: Hardware-Software Co-Design | Dec 8 |

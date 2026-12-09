@@ -4894,5 +4894,41 @@
     "url": "https://careers.amd.com/jobs/108435?lang=en-us&iis=Job+Board&iisn=Linkedin",
     "board": "linkedin",
     "date_added": "2026-12-08"
+  },
+  {
+    "company": "AMD",
+    "role": "Silicon Design Verification Engineer",
+    "location": "San Jose, CA",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/105531?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "AMD",
+    "role": "Design Verification Engineer",
+    "location": "Austin, TX",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/106989?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "Skyworks",
+    "role": "Systems Modeling Summer Internship (May - Aug '27)",
+    "location": "San Jose, CA",
+    "type": "Summer 2027 Intern",
+    "url": "https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-%28May-Aug-%2727%29-CA-95134/1457345200/?feedId=177000&utm_source=LinkedInJobPostings&utm_campaign=Skyworks_LinkedIn",
+    "board": "linkedin",
+    "date_added": "2026-12-09"
+  },
+  {
+    "company": "Skyworks",
+    "role": "RISC-V Processing Summer Internship (May-Aug '27)",
+    "location": "San Jose, CA",
+    "type": "Summer 2027 Intern",
+    "url": "https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-%28May-Aug-%2727%29-CA-95134/1457345000/?feedId=177000&utm_source=LinkedInJobPostings&utm_campaign=Skyworks_LinkedIn",
+    "board": "linkedin",
+    "date_added": "2026-12-09"
   }
 ]
