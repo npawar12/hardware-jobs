@@ -18,6 +18,11 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Ambiq | Physical Design Summer Intern | Austin, Texas, United States | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
+| Amazon | ASIC Engineer | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10613806/asic-engineer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
+| ↳ | ASIC Engineer | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10532796/asic-engineer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
+| ↳ | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | US, CA, San Diego | Early Career | <a href="https://www.amazon.jobs/en/jobs/10623375/senior-hw-dev-engineer-antenna-systems-leo-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
+| ↳ | Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027 | US, WA, Seattle | Early Career | <a href="https://www.amazon.jobs/en/jobs/10623850/hardware-development-engineer-leo-early-career-2027-early-career-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 8-->0d |
 | Cisco | ASIC DFT Developer | Vancouver, British Columbia, Canada | Early Career | 🔒 | <!--Dec 7-->1d |
 | Amazon | Senior Cloud Hardware Development Engineer, Network Product Development | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10621677/senior-cloud-hardware-development-engineer-network-product-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 6-->2d |
 | Intel | PROM Logic Design Engineer | US, Texas, Austin | Early Career | 🔒 | <!--Dec 6-->2d |

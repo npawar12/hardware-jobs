@@ -6,6 +6,11 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Ambiq | Physical Design Summer Intern | Dec 8 |
+| Amazon | ASIC Engineer | Dec 8 |
+| Amazon | ASIC Engineer | Dec 8 |
+| Amazon | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | Dec 8 |
+| Amazon | Hardware Development Engineer LEO, Early Career 2027, Early Career - 2027 | Dec 8 |
 | Cisco | ASIC DFT Developer | Dec 7 |
 | Amazon | Senior Cloud Hardware Development Engineer, Network Product Development | Dec 6 |
 | Intel | PROM Logic Design Engineer | Dec 6 |
