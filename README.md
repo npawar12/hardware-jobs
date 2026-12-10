@@ -773,11 +773,11 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Senior Design Verification Engineer | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/8b8cec23-a6b9-4c65-9922-18c054a10a2b"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
 | ↳ | Senior Design Verification Engineer (BO - 01) | Chandler, Arizona | Early Career | <a href="https://jobs.eu.lever.co/cirrus/b445eca7-de7a-4b61-952c-fc9f6bcfbe6c"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
 | ↳ | Senior Digital Design Engineer | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/5863b069-012f-4520-a4d7-7181e73bb506"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
-| ↳ | Senior Formal Verification Engineer (CH-64001149) | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/37d8ca48-3156-422f-ad6a-183e8f67d2f0"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
+| ↳ | Senior Formal Verification Engineer (CH-64001149) | Austin, Texas | Early Career | 🔒 | <!--Jul 11-->151d |
 | Amazon | Sr. Physical Design Verification Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | 🔒 | <!--Jul 11-->151d |
 | ↳ | SOC Top Level Physical Design Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10416604/soc-top-level-physical-design-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
 | ↳ | ASIC Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/3189504/asic-design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
-| ↳ | Sr. ASIC Design Verification Engineer, Amazon Leo | US, CA, San Diego | Early Career | <a href="https://www.amazon.jobs/en/jobs/10457251/sr-asic-design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->151d |
+| ↳ | Sr. ASIC Design Verification Engineer, Amazon Leo | US, CA, San Diego | Early Career | 🔒 | <!--Jul 11-->151d |
 | ↳ | Senior CAD Engineer, ASIC Development Infrastructure, RTL Design | US, ID, Boise | Early Career | 🔒 | <!--Jul 11-->151d |
 | ↳ | Sr. Physical Design Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | 🔒 | <!--Jul 11-->151d |
 | ↳ | ASIC Engineer, Project Leo | US, CA, San Diego | Early Career | 🔒 | <!--Jul 11-->151d |
@@ -1480,7 +1480,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Cores Silicon Validation Engineer | Austin, TX | Early Career | 🔒 | <!--Jul 16-->146d |
 | ↳ | Sr. Silicon Design Engineer | San Jose, CA | Early Career | 🔒 | <!--Jul 16-->146d |
 | ↳ | Product Planning Engineer-ASIC/SoC | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/84773?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 16-->146d |
-| ↳ | SOC Silicon Design Engineer | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/86221?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 16-->146d |
+| ↳ | SOC Silicon Design Engineer | Austin, TX | Early Career | 🔒 | <!--Jul 16-->146d |
 | Two Sigma | Two Sigma Securities, Hardware Engineer | New York, United States | Early Career | <a href="https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Two-Sigma-Securities-Hardware-Engineer/13090?source=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 16-->146d |
 | AMD | Design Verification Engineer | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/86121?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 15-->147d |
 | ↳ | Senior SoC Power Modeling Engineer | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/84933?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 15-->147d |
