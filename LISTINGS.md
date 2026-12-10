@@ -6,6 +6,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Amazon | Junior ASIC Design Verification Engineer, Amazon Leo | Dec 9 |
+| Amazon | Senior HW Dev Engineer - Antenna Systems, Leo Hardware Development | Dec 9 |
 | Ambiq | Physical Design Summer Intern | Dec 8 |
 | Amazon | ASIC Engineer | Dec 8 |
 | Amazon | ASIC Engineer | Dec 8 |
