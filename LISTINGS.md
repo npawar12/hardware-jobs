@@ -984,6 +984,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Google | Silicon Validation Product Engineer, Google Cloud | Dec 10 |
+| IBM | Hardware Developer Engineer (Tape Analog ASIC Designer) | Dec 10 |
 | AMD | Silicon Design Verification Engineer | Dec 9 |
 | AMD | Design Verification Engineer | Dec 9 |
 | Skyworks | Systems Modeling Summer Internship (May - Aug '27) | Dec 9 |
