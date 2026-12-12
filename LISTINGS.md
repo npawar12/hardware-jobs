@@ -6,6 +6,9 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Cisco | ASIC Physical Design Engineer | Dec 12 |
+| Cisco | Sr. ASIC Physical Design Developer | Dec 12 |
+| Intel | Senior IP Design Verification Engineer | Dec 12 |
 | Amazon | Design Verification Engineer, Amazon Leo | Dec 11 |
 | Etched | Datapath Architecture Intern | Dec 11 |
 | Amazon | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Dec 11 |

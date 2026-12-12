@@ -8782,5 +8782,32 @@
     "url": "https://www.amazon.jobs/en/jobs/10627207/design-verification-engineer-amazon-leo",
     "board": "amazon",
     "date_added": "2026-12-11"
+  },
+  {
+    "company": "Cisco",
+    "role": "ASIC Physical Design Engineer",
+    "location": "San Jose, California, US",
+    "type": "Early Career",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/ASIC-Physical-Design-Engineer_2033565",
+    "board": "workday_cisco",
+    "date_added": "2026-12-12"
+  },
+  {
+    "company": "Cisco",
+    "role": "Sr. ASIC Physical Design Developer",
+    "location": "Vancouver, British Columbia, Canada",
+    "type": "Early Career",
+    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/Sr-ASIC-Product-Design-Developer_2030954",
+    "board": "workday_cisco",
+    "date_added": "2026-12-12"
+  },
+  {
+    "company": "Intel",
+    "role": "Senior IP Design Verification Engineer",
+    "location": "US, Texas, Austin",
+    "type": "Early Career",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Senior-IP-Design-Verification-Engineer_JR0289882",
+    "board": "workday_intel",
+    "date_added": "2026-12-12"
   }
 ]
