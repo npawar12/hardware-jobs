@@ -18,6 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Amazon | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10627207/design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 11-->0d |
 | Etched | Datapath Architecture Intern | San Jose | Summer 2027 Intern | <a href="https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 11-->0d |
 | Amazon | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | US, WA, Redmond | Summer 2027 Intern | <a href="https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 11-->0d |
 | Amazon | Power Electronics Engineer, AWS Board Core Design Services | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10624894/power-electronics-engineer-aws-board-core-design-services"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 10-->1d |

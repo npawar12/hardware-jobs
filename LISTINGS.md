@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Amazon | Design Verification Engineer, Amazon Leo | Dec 11 |
 | Etched | Datapath Architecture Intern | Dec 11 |
 | Amazon | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Dec 11 |
 | Amazon | Power Electronics Engineer, AWS Board Core Design Services | Dec 10 |
