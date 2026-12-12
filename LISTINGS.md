@@ -986,6 +986,11 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Microsoft | Senior Design Verification Engineer | Dec 11 |
+| Synopsys | Summer 2027: Hardware-Assisted Verification & Agentic AI Intern | Dec 11 |
+| Teradyne | Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | Dec 11 |
+| Siemens EDA | Strategic Student Program: Software Development Intern (Summer 2027; EDA) | Dec 11 |
+| Siemens EDA | Strategic Student Program: Software Development Intern (Summer 2027; EDA HAV) | Dec 11 |
 | Google | Silicon Validation Product Engineer, Google Cloud | Dec 10 |
 | IBM | Hardware Developer Engineer (Tape Analog ASIC Designer) | Dec 10 |
 | AMD | Silicon Design Verification Engineer | Dec 9 |
