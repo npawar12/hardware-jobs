@@ -84,7 +84,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Samsung Semiconductor | Senior Engineer, Design Verification | San Jose, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8039638003"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->28d |
 | Broadcom | Design Verification Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Nov 13-->28d |
 | ↳ | ASIC Implementation Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Nov 13-->28d |
-| Amazon | ASIC Product Engineer, Silicon | US, CA, Sunnyvale | Early Career | <a href="https://www.amazon.jobs/en/jobs/10604679/asic-product-engineer-silicon"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->28d |
+| Amazon | ASIC Product Engineer, Silicon | US, CA, Sunnyvale | Early Career | 🔒 | <!--Nov 13-->28d |
 | ↳ | MLA Design Verification Engineer I, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10604657/mla-design-verification-engineer-i-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->28d |
 | NVIDIA | Senior ASIC Design Engineer, Memory Controller | US, CA, Santa Clara | Early Career | 🔒 | <!--Nov 13-->28d |
 | Amazon | Drone Test and Simulation Hardware Development Engineer, Prime Air | US, WA, Seattle | Early Career | 🔒 | <!--Nov 13-->28d |
@@ -133,7 +133,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Amazon | ASIC Formal Verification Engineer I, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10597433/asic-formal-verification-engineer-i-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 5-->36d |
 | NVIDIA | VLSI Timing Methodology Intern - Summer 2027 | US, CA, Santa Clara | Summer 2027 Intern | 🔒 | <!--Nov 5-->36d |
 | Micron | Senior Design Verification Engineer | Minneapolis, MN | Early Career | 🔒 | <!--Nov 5-->36d |
-| Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10597310/junior-design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 5-->36d |
+| Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Nov 5-->36d |
 | ↳ | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10597294/design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 5-->36d |
 | Ciena | Senior Digital ASIC Verification Engineer | Ottawa | Early Career | 🔒 | <!--Nov 4-->37d |
 | Texas Instruments | Digital Design Verification Engineering Intern | Santa Clara, CA, United States | Summer 2027 Intern | <a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019665"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 4-->37d |
@@ -213,7 +213,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Ambarella | Physical Design Engineer Intern | US Headquarters | Summer 2027 Intern | 🔒 | <!--Oct 22-->50d |
 | Lightmatter | Electro-Optic Link Hardware Engineer   | Boston, MA; Mountain View, CA | Early Career | <a href="https://boards.greenhouse.io/lightmatter/jobs/5408439008?gh_jid=5408439008"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->50d |
 | Cisco | ASIC DFT STA Engineer | San Jose, California, US | Early Career | 🔒 | <!--Oct 22-->50d |
-| Amazon | ASIC Formal Verification Engineer I, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10586351/asic-formal-verification-engineer-i-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->50d |
+| Amazon | ASIC Formal Verification Engineer I, Annapurna Labs | US, TX, Austin | Early Career | 🔒 | <!--Oct 22-->50d |
 | ↳ | Sr. Mgr Liquid Cooling Ops, AWS Hardware Engineering Services | US, WA, Seattle | Early Career | <a href="https://www.amazon.jobs/en/jobs/10585886/sr-mgr-liquid-cooling-ops-aws-hardware-engineering-services"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 22-->50d |
 | Cisco | ASIC Packaging Signal/Power Integrity Hardware Engineer (Hybrid) | San Jose, California, US | Early Career | 🔒 | <!--Oct 21-->51d |
 | Marvell | Silicon Validation Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Oct 21-->51d |
@@ -249,7 +249,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Cisco | ASIC Design Engineer I (Intern) - United States | San Jose, California, US | Summer 2027 Intern | 🔒 | <!--Oct 14-->58d |
 | Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Oct 14-->58d |
 | ↳ | Hardware Development Engineer, Antenna | US, WA, Redmond | Early Career | 🔒 | <!--Oct 14-->58d |
-| Zoox | Hardware Engineer - Test Development | Foster City, CA | Early Career | <a href="https://jobs.lever.co/zoox/a90cfd71-9434-4013-adf1-85111e5ce65f"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->58d |
+| Zoox | Hardware Engineer - Test Development | Foster City, CA | Early Career | 🔒 | <!--Oct 14-->58d |
 | OpenAI | SoC Engineer | San Francisco | Early Career | <a href="https://jobs.ashbyhq.com/openai/e8e7fd72-bc4e-4717-8a67-81e4798372c7"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->58d |
 | Tenstorrent | Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada) | Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->58d |
 | ↳ | Systems Intern - Validation, Software, Design, Architecture & Packaging (USA) | Austin, Texas, United States; Santa Clara, California, United States | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264424007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Oct 14-->58d |
@@ -485,7 +485,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Broadcom | DFT Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Aug 31-->102d |
 | Amazon | Cloud Hardware Development Engineer , Network Product Development  | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10522481/cloud-hardware-development-engineer-network-product-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 31-->102d |
 | Broadcom | ASIC Verification Engineer | USA-CA Irvine Alton Parkway Bldg 2 | Early Career | 🔒 | <!--Aug 28-->105d |
-| Amazon | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10519874/design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Aug 28-->105d |
+| Amazon | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Aug 28-->105d |
 | ↳ | DFT Engineer, Amazon Leo | US, CA, San Diego | Early Career | 🔒 | <!--Aug 28-->105d |
 | Cisco | ASIC Engineer | San Jose, California, US | Early Career | 🔒 | <!--Aug 28-->105d |
 | Cisco | ASIC Test Development Engineer | San Jose, California, US | Early Career | 🔒 | <!--Aug 28-->105d |
@@ -964,7 +964,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Rust SW-Silicon Co-verification Engineer | Mountain View, CA | Early Career | 🔒 | <!--Jul 10-->154d |
 | ↳ | Silicon Design-for-Test (DFT) Engineer | Mountain View, CA | Early Career | 🔒 | <!--Jul 10-->154d |
 | ↳ | SOC Integration Engineer | Mountain View, CA | Early Career | 🔒 | <!--Jul 10-->154d |
-| OpenAI | Physical Design Engineer  | San Francisco | Early Career | <a href="https://jobs.ashbyhq.com/openai/5a265d2b-683f-4cea-9b69-8e137e704ab3"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->154d |
+| OpenAI | Physical Design Engineer  | San Francisco | Early Career | 🔒 | <!--Jul 10-->154d |
 | ↳ | Senior RTL Engineer, Interconnect Design | San Francisco | Early Career | 🔒 | <!--Jul 10-->154d |
 | Optiver | FPGA Engineer | Chicago, Illinois, United States | Early Career | <a href="https://www.optiver.com/join-us/jobs/8375607002/?gh_jid=8375607002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->154d |
 | ↳ | FPGA Engineer | New York, New York | Early Career | 🔒 | <!--Jul 10-->154d |
