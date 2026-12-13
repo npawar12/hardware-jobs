@@ -990,6 +990,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Microsoft | SoC Integration Engineer | Dec 12 |
+| Synopsys | Summer 2027: Agentic AI for Design & Verification Intern | Dec 12 |
+| Siemens EDA | Strategic Student Program: Physical Design & Product Engineering Intern (Summer 2027, EDA) | Dec 12 |
+| Siemens EDA | Strategic Student Program: Software Development Intern (Summer 2027, EDA) | Dec 12 |
 | Microsoft | Senior Design Verification Engineer | Dec 11 |
 | Synopsys | Summer 2027: Hardware-Assisted Verification & Agentic AI Intern | Dec 11 |
 | Teradyne | Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | Dec 11 |
