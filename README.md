@@ -18,9 +18,9 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
-| Marvell | Digital IC Design Intern - (BS/MS) Co-Op 2027 | Ottawa, Canada | Co-op | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 13-->0d |
-| ↳ | Synthesis and STA Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 13-->0d |
-| ↳ | RTL Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 13-->0d |
+| Marvell | Digital IC Design Intern - (BS/MS) Co-Op 2027 | Ottawa, Canada | Co-op | 🔒 | <!--Dec 13-->0d |
+| ↳ | Synthesis and STA Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 13-->0d |
+| ↳ | RTL Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 13-->0d |
 | Cisco | ASIC Physical Design Engineer | San Jose, California, US | Early Career | 🔒 | <!--Dec 12-->1d |
 | ↳ | Sr. ASIC Physical Design Developer | Vancouver, British Columbia, Canada | Early Career | 🔒 | <!--Dec 12-->1d |
 | Intel | Senior IP Design Verification Engineer | US, Texas, Austin | Early Career | 🔒 | <!--Dec 12-->1d |
