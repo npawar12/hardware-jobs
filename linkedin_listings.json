@@ -5029,5 +5029,32 @@
     "url": "https://jobs.siemens.com/externaljobs/JobDetail/531926?source=LinkedIn&sourceType=PREMIUM_POST_SITE",
     "board": "linkedin",
     "date_added": "2026-12-12"
+  },
+  {
+    "company": "AMD",
+    "role": "Hardware Design Engineer, High-Speed PCB & SI/PI",
+    "location": "Austin, TX",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/106786?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-13"
+  },
+  {
+    "company": "Synopsys",
+    "role": "Summer 2027: GPU-Accelerated Design Analysis & Verification Intern",
+    "location": "Sunnyvale, CA",
+    "type": "Summer 2027 Intern",
+    "url": "https://careers.synopsys.com/job/-/-/44408/104504987728",
+    "board": "linkedin",
+    "date_added": "2026-12-13"
+  },
+  {
+    "company": "MACOM",
+    "role": "Analog / Mixed Signal IC Design Engineer",
+    "location": "Hillsboro, OR",
+    "type": "Early Career",
+    "url": "https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/3919?c=macomtech&source=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-13"
   }
 ]

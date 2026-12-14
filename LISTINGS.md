@@ -990,6 +990,9 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | Hardware Design Engineer, High-Speed PCB & SI/PI | Dec 13 |
+| Synopsys | Summer 2027: GPU-Accelerated Design Analysis & Verification Intern | Dec 13 |
+| MACOM | Analog / Mixed Signal IC Design Engineer | Dec 13 |
 | Microsoft | SoC Integration Engineer | Dec 12 |
 | Synopsys | Summer 2027: Agentic AI for Design & Verification Intern | Dec 12 |
 | Siemens EDA | Strategic Student Program: Physical Design & Product Engineering Intern (Summer 2027, EDA) | Dec 12 |

@@ -1006,6 +1006,9 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START linkedin -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| AMD | Hardware Design Engineer, High-Speed PCB & SI/PI | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/106786?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 13-->0d |
+| Synopsys | Summer 2027: GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 Intern | <a href="https://careers.synopsys.com/job/-/-/44408/104504987728"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 13-->0d |
+| MACOM | Analog / Mixed Signal IC Design Engineer | Hillsboro, OR | Early Career | <a href="https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/3919?c=macomtech&source=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 13-->0d |
 | Microsoft | SoC Integration Engineer | Raleigh, NC | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557135709?utm_source=linkedin&domain=microsoft.com&source=linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 12-->1d |
 | Synopsys | Summer 2027: Agentic AI for Design & Verification Intern | Sunnyvale, CA | Summer 2027 Intern | <a href="https://careers.synopsys.com/job/-/-/44408/104487393584"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 12-->1d |
 | Siemens EDA | Strategic Student Program: Physical Design & Product Engineering Intern (Summer 2027, EDA) | Santa Clara, CA | Summer 2027 Intern | <a href="https://jobs.siemens.com/externaljobs/JobDetail/531573?source=LinkedIn&sourceType=PREMIUM_POST_SITE"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 12-->1d |
