@@ -6,6 +6,9 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Marvell | Digital IC Design Intern - (BS/MS) Co-Op 2027 | Dec 13 |
+| Marvell | Synthesis and STA Intern, BS - Summer 2027 | Dec 13 |
+| Marvell | RTL Design Intern, BS - Summer 2027 | Dec 13 |
 | Cisco | ASIC Physical Design Engineer | Dec 12 |
 | Cisco | Sr. ASIC Physical Design Developer | Dec 12 |
 | Intel | Senior IP Design Verification Engineer | Dec 12 |
