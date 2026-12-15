@@ -993,6 +993,9 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | Programmable Interface Digital Design Engineer | Dec 15 |
+| AMD | PCB CAD Layout - Hardware Development Engineer | Dec 15 |
+| IBM | Hardware and Systems Developer Intern 2027 -New York | Dec 15 |
 | AMD | Hardware Design Engineer, High-Speed PCB & SI/PI | Dec 13 |
 | Synopsys | Summer 2027: GPU-Accelerated Design Analysis & Verification Intern | Dec 13 |
 | MACOM | Analog / Mixed Signal IC Design Engineer | Dec 13 |

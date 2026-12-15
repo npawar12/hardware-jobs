@@ -5056,5 +5056,32 @@
     "url": "https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/3919?c=macomtech&source=Linkedin",
     "board": "linkedin",
     "date_added": "2026-12-13"
+  },
+  {
+    "company": "AMD",
+    "role": "Programmable Interface Digital Design Engineer",
+    "location": "San Jose, CA",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/111279?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "AMD",
+    "role": "PCB CAD Layout - Hardware Development Engineer",
+    "location": "Santa Clara, CA",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/94286?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-15"
+  },
+  {
+    "company": "IBM",
+    "role": "Hardware and Systems Developer Intern 2027 -New York",
+    "location": "Poughkeepsie, NY",
+    "type": "Summer 2027 Intern",
+    "url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=130114&source=SN_LinkedIn",
+    "board": "linkedin",
+    "date_added": "2026-12-15"
   }
 ]
