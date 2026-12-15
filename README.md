@@ -18,6 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Amazon | RTL Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10629013/rtl-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->0d |
 | Marvell | Digital IC Design Intern - (BS/MS) Co-Op 2027 | Ottawa, Canada | Co-op | 🔒 | <!--Dec 13-->2d |
 | ↳ | Synthesis and STA Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 13-->2d |
 | ↳ | RTL Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 13-->2d |

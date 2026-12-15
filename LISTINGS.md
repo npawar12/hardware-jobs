@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Amazon | RTL Engineer, Annapurna Labs | Dec 15 |
 | Marvell | Digital IC Design Intern - (BS/MS) Co-Op 2027 | Dec 13 |
 | Marvell | Synthesis and STA Intern, BS - Summer 2027 | Dec 13 |
 | Marvell | RTL Design Intern, BS - Summer 2027 | Dec 13 |
