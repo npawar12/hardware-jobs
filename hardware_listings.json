@@ -8845,5 +8845,41 @@
     "url": "https://www.amazon.jobs/en/jobs/10629013/rtl-engineer-annapurna-labs",
     "board": "amazon",
     "date_added": "2026-12-15"
+  },
+  {
+    "company": "Astera Labs",
+    "role": "Senior Digital Design Engineer  ",
+    "location": "Toronto, Ontario, Canada",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4764889005",
+    "board": "greenhouse_asteralabs",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Tenstorrent",
+    "role": "RTL Engineer, Die-to-Die Link Layer",
+    "location": "Santa Clara, California, United States",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5324902007",
+    "board": "greenhouse_tenstorrent",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Ambiq",
+    "role": "Validation Summer Intern",
+    "location": "Austin, Texas, United States",
+    "type": "Summer 2027 Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009",
+    "board": "greenhouse_ambiqmicroinc",
+    "date_added": "2026-12-16"
+  },
+  {
+    "company": "Amazon",
+    "role": "Connectivity Cloud Hardware Engineer, AWS Data Center",
+    "location": "US, CA, Cupertino",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10630293/connectivity-cloud-hardware-engineer-aws-data-center",
+    "board": "amazon",
+    "date_added": "2026-12-16"
   }
 ]

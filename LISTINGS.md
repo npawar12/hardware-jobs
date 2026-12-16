@@ -6,6 +6,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Astera Labs | Senior Digital Design Engineer | Dec 16 |
+| Tenstorrent | RTL Engineer, Die-to-Die Link Layer | Dec 16 |
+| Ambiq | Validation Summer Intern | Dec 16 |
+| Amazon | Connectivity Cloud Hardware Engineer, AWS Data Center | Dec 16 |
 | Amazon | RTL Engineer, Annapurna Labs | Dec 15 |
 | Marvell | Digital IC Design Intern - (BS/MS) Co-Op 2027 | Dec 13 |
 | Marvell | Synthesis and STA Intern, BS - Summer 2027 | Dec 13 |
