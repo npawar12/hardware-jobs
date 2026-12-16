@@ -994,6 +994,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | SoC Emulation & Prototyping Engineer | Dec 15 |
 | AMD | Programmable Interface Digital Design Engineer | Dec 15 |
 | AMD | PCB CAD Layout - Hardware Development Engineer | Dec 15 |
 | IBM | Hardware and Systems Developer Intern 2027 -New York | Dec 15 |

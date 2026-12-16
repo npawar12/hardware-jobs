@@ -1010,6 +1010,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START linkedin -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| AMD | SoC Emulation & Prototyping Engineer | California, United States | Early Career | <a href="https://careers.amd.com/jobs/107445?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->0d |
 | AMD | Programmable Interface Digital Design Engineer | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/111279?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->0d |
 | ↳ | PCB CAD Layout - Hardware Development Engineer | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/94286?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->0d |
 | IBM | Hardware and Systems Developer Intern 2027 -New York | Poughkeepsie, NY | Summer 2027 Intern | <a href="https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=130114&source=SN_LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->0d |
