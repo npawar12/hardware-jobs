@@ -1015,6 +1015,10 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START linkedin -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| AMD | SoC Physical Integration Engineer | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/107247?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->0d |
+| ↳ | FPGA Design Engineer | San Jose, CA | Early Career | <a href=""><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->0d |
+| IBM | Entry level Hardware Developer - Austin, TX - 2027 | Austin, TX | Early Career | <a href="https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=130106&source=SN_LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->0d |
+| Teradyne | Hardware Verification Engineering Intern (Teradyne, North Reading, MA) | North Reading, MA | Summer 2027 Intern | <a href="https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineering-Intern-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459375400/?utm_source=LINKEDIN&utm_medium=referrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->0d |
 | AMD | SoC Emulation & Prototyping Engineer | California, United States | Early Career | <a href="https://careers.amd.com/jobs/107445?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->2d |
 | AMD | Programmable Interface Digital Design Engineer | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/111279?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->2d |
 | ↳ | PCB CAD Layout - Hardware Development Engineer | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/94286?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 15-->2d |

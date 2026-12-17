@@ -999,6 +999,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| AMD | SoC Physical Integration Engineer | Dec 17 |
+| AMD | FPGA Design Engineer | Dec 17 |
+| IBM | Entry level Hardware Developer - Austin, TX - 2027 | Dec 17 |
+| Teradyne | Hardware Verification Engineering Intern (Teradyne, North Reading, MA) | Dec 17 |
 | AMD | SoC Emulation & Prototyping Engineer | Dec 15 |
 | AMD | Programmable Interface Digital Design Engineer | Dec 15 |
 | AMD | PCB CAD Layout - Hardware Development Engineer | Dec 15 |

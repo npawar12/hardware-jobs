@@ -5092,5 +5092,41 @@
     "url": "https://careers.amd.com/jobs/107445?lang=en-us&iis=Job+Board&iisn=Linkedin",
     "board": "linkedin",
     "date_added": "2026-12-15"
+  },
+  {
+    "company": "AMD",
+    "role": "SoC Physical Integration Engineer",
+    "location": "San Jose, CA",
+    "type": "Early Career",
+    "url": "https://careers.amd.com/jobs/107247?lang=en-us&iis=Job+Board&iisn=Linkedin",
+    "board": "linkedin",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "AMD",
+    "role": "FPGA Design Engineer",
+    "location": "San Jose, CA",
+    "type": "Early Career",
+    "url": "",
+    "board": "linkedin",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "IBM",
+    "role": "Entry level Hardware Developer - Austin, TX - 2027",
+    "location": "Austin, TX",
+    "type": "Early Career",
+    "url": "https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=130106&source=SN_LinkedIn",
+    "board": "linkedin",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "Teradyne",
+    "role": "Hardware Verification Engineering Intern (Teradyne, North Reading, MA)",
+    "location": "North Reading, MA",
+    "type": "Summer 2027 Intern",
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineering-Intern-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459375400/?utm_source=LINKEDIN&utm_medium=referrer",
+    "board": "linkedin",
+    "date_added": "2026-12-17"
   }
 ]
