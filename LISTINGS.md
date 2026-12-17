@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Amazon | Software Development Engineer, SoC HAL | Dec 17 |
 | Ambiq | Digital Verification Engineer | Dec 17 |
 | Amazon | Formal Verification Engineer | Dec 17 |
 | Renesas | Design Verification Intern | Dec 16 |
