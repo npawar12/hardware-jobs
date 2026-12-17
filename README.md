@@ -113,7 +113,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | ASIC Implementation Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Nov 11-->35d |
 | ↳ | IC Design Engineer | USA-Colorado-Fort Collins-4380 Ziegler Road | Early Career | 🔒 | <!--Nov 11-->35d |
 | Amazon | HW Validation Engineer , Amazon Leo Hardware Development, Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Nov 11-->35d |
-| ↳ | Hardware Support Engineer, RDPI Global Engineering Hardware Development | US, MA, Westborough | Early Career | <a href="https://www.amazon.jobs/en/jobs/10589223/hardware-support-engineer-rdpi-global-engineering-hardware-development"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 11-->35d |
+| ↳ | Hardware Support Engineer, RDPI Global Engineering Hardware Development | US, MA, Westborough | Early Career | 🔒 | <!--Nov 11-->35d |
 | ↳ | Post-Silicon Systems Validation Engineer I, Annapurna Labs | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10602663/post-silicon-systems-validation-engineer-i-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 11-->35d |
 | Western Digital | Summer 2027 Intern - Hardware Engineering | San Jose, CA | Summer 2027 Intern | <a href="https://api.smartrecruiters.com/v1/companies/westerndigital/postings/744000160975864"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 10-->36d |
 | Amazon | HW Validation Engineer , Amazon Leo Hardware Development | US, WA, Redmond | Early Career | 🔒 | <!--Nov 10-->36d |
@@ -146,14 +146,14 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | NVIDIA | VLSI Timing Methodology Intern - Summer 2027 | US, CA, Santa Clara | Summer 2027 Intern | 🔒 | <!--Nov 5-->41d |
 | Micron | Senior Design Verification Engineer | Minneapolis, MN | Early Career | 🔒 | <!--Nov 5-->41d |
 | Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Nov 5-->41d |
-| ↳ | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/10597294/design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 5-->41d |
+| ↳ | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Nov 5-->41d |
 | Ciena | Senior Digital ASIC Verification Engineer | Ottawa | Early Career | 🔒 | <!--Nov 4-->42d |
 | Texas Instruments | Digital Design Verification Engineering Intern | Santa Clara, CA, United States | Summer 2027 Intern | <a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019665"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 4-->42d |
 | Teledyne |  Hardware Design Test Coop | Canada - Waterloo, ON | Co-op | 🔒 | <!--Nov 4-->42d |
 | Intel | Physical Design Clocking Engineer | US, California, Santa Clara | Early Career | 🔒 | <!--Nov 4-->42d |
 | Amazon | Senior Engineer, SoC HAL | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10596233/senior-engineer-soc-hal"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 4-->42d |
 | Broadcom | Jr. Hardware Engineer | Ottawa March Road | Early Career | 🔒 | <!--Nov 3-->43d |
-| Cirrus Logic | FPGA Implementation Engineer (JR) | Austin, Texas | Early Career | <a href="https://jobs.eu.lever.co/cirrus/0978e83d-5a48-4c25-ac20-5ca8bac6b363"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 3-->43d |
+| Cirrus Logic | FPGA Implementation Engineer (JR) | Austin, Texas | Early Career | 🔒 | <!--Nov 3-->43d |
 | NVIDIA | PCIe Post-Silicon Validation Engineer - New College Grad 2027 | US, CA, Santa Clara | New Grad | 🔒 | <!--Nov 3-->43d |
 | Cisco | Hardware Engineer PhD Co-op - United States | San Jose, California, US | Co-op | 🔒 | <!--Nov 3-->43d |
 | ↳ | Sr. ASIC Design Verification Engineer | San Jose, California, US | Early Career | 🔒 | <!--Nov 3-->43d |
@@ -792,7 +792,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | Senior Formal Verification Engineer (CH-64001149) | Austin, Texas | Early Career | 🔒 | <!--Jul 11-->158d |
 | Amazon | Sr. Physical Design Verification Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | 🔒 | <!--Jul 11-->158d |
 | ↳ | SOC Top Level Physical Design Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10416604/soc-top-level-physical-design-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->158d |
-| ↳ | ASIC Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | <a href="https://www.amazon.jobs/en/jobs/3189504/asic-design-verification-engineer-amazon-leo"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 11-->158d |
+| ↳ | ASIC Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Jul 11-->158d |
 | ↳ | Sr. ASIC Design Verification Engineer, Amazon Leo | US, CA, San Diego | Early Career | 🔒 | <!--Jul 11-->158d |
 | ↳ | Senior CAD Engineer, ASIC Development Infrastructure, RTL Design | US, ID, Boise | Early Career | 🔒 | <!--Jul 11-->158d |
 | ↳ | Sr. Physical Design Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | 🔒 | <!--Jul 11-->158d |
@@ -1099,8 +1099,8 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | ASIC Engineer, Implementation - CAD | Sunnyvale, CA | Early Career | <a href="https://jsv3.recruitics.com/redirect?rx_cid=3239&rx_jobId=a1KiE0000002TcDUAU&rx_url=https%3A%2F%2Fwww.metacareers.com%2Fjobs%2F1085648857411637%2F%3Frx_campaign%3DLinkedin1%26rx_ch%3Dconnector%26rx_group%3D126320%26rx_id%3Dcb8316a1-c69c-11f1-8d6e-cd216a6418cd%26rx_job%3Da1KiE0000002TcDUAU%26rx_medium%3Dpost%26rx_product%3Dslot-jobs%252Ccore%26rx_r%3Dnone%26rx_source%3DLinkedin%26rx_vp%3Dslots%26utm_campaign%3DJob%252Bboard%26utm_medium%3Djobs%26utm_source%3DLIpaid"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 15-->31d |
 | Infineon | Graduate- Senior Engineer Digital Design | San Jose, CA | Early Career | <a href="https://jobs.infineon.com/careers/job/563808972366951?utm_source=linkedin&domain=infineon.com#!source=400"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 14-->32d |
 | ↳ | Graduate- Engineer Digital Design | San Jose, CA | New Grad | <a href="https://jobs.infineon.com/careers/job/563808972366947?utm_source=linkedin&domain=infineon.com#!source=400"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 14-->32d |
-| AMD | Sr. CPU Core RTL Design Engineer | Boxborough, MA | Early Career | <a href="https://careers.amd.com/jobs/97990?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->33d |
-| ↳ | Sr. CPU Core RTL Design Engineer | Fort Collins, CO | Early Career | <a href="https://careers.amd.com/jobs/97991?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->33d |
+| AMD | Sr. CPU Core RTL Design Engineer | Boxborough, MA | Early Career | 🔒 | <!--Nov 13-->33d |
+| ↳ | Sr. CPU Core RTL Design Engineer | Fort Collins, CO | Early Career | 🔒 | <!--Nov 13-->33d |
 | ↳ | Sr. CPU Core RTL Design Engineer | Austin, TX | Early Career | <a href="https://careers.amd.com/jobs/97992?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->33d |
 | Google | RTL Design Engineer, Google | Sunnyvale, CA | Early Career | <a href="https://careers.google.com/jobs/results/84385896404525766-rtl-design-engineer/?src=Online/LinkedIn/linkedin_us&utm_source=linkedin&utm_medium=jobposting&utm_campaign=contract"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->33d |
 | IBM | Entry level Hardware Developer - Rochester, MN - 2027 | Rochester, MN | Early Career | <a href="https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=136982&source=SN_LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 13-->33d |
@@ -1513,7 +1513,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | AMD | CPU Core Physical Design Engineer | Boxborough, MA | Early Career | 🔒 | <!--Jul 16-->153d |
 | ↳ | Cores Silicon Validation Engineer | Austin, TX | Early Career | 🔒 | <!--Jul 16-->153d |
 | ↳ | Sr. Silicon Design Engineer | San Jose, CA | Early Career | 🔒 | <!--Jul 16-->153d |
-| ↳ | Product Planning Engineer-ASIC/SoC | San Jose, CA | Early Career | <a href="https://careers.amd.com/jobs/84773?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 16-->153d |
+| ↳ | Product Planning Engineer-ASIC/SoC | San Jose, CA | Early Career | 🔒 | <!--Jul 16-->153d |
 | ↳ | SOC Silicon Design Engineer | Austin, TX | Early Career | 🔒 | <!--Jul 16-->153d |
 | Two Sigma | Two Sigma Securities, Hardware Engineer | New York, United States | Early Career | <a href="https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Two-Sigma-Securities-Hardware-Engineer/13090?source=LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 16-->153d |
 | AMD | Design Verification Engineer | Santa Clara, CA | Early Career | <a href="https://careers.amd.com/jobs/86121?lang=en-us&iis=Job+Board&iisn=Linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 15-->154d |
