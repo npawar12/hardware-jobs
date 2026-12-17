@@ -8890,5 +8890,23 @@
     "url": "https://api.smartrecruiters.com/v1/companies/RenesasElectronics/postings/744000167507959",
     "board": "smartrecruiters_RenesasElectronics",
     "date_added": "2026-12-16"
+  },
+  {
+    "company": "Ambiq",
+    "role": "Digital Verification Engineer",
+    "location": "Austin, Texas, United States",
+    "type": "Early Career",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009",
+    "board": "greenhouse_ambiqmicroinc",
+    "date_added": "2026-12-17"
+  },
+  {
+    "company": "Amazon",
+    "role": "Formal Verification Engineer",
+    "location": "US, CA, Cupertino",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10502839/formal-verification-engineer",
+    "board": "amazon",
+    "date_added": "2026-12-17"
   }
 ]
