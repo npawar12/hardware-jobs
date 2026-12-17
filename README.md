@@ -18,6 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Renesas | Design Verification Intern | Duluth, GEORGIA | Summer 2027 Intern | <a href="https://api.smartrecruiters.com/v1/companies/RenesasElectronics/postings/744000167507959"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 16-->0d |
 | Astera Labs | Senior Digital Design Engineer   | Toronto, Ontario, Canada | Early Career | <a href="https://job-boards.greenhouse.io/asteralabs/jobs/4764889005"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 16-->0d |
 | Tenstorrent | RTL Engineer, Die-to-Die Link Layer | Santa Clara, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/tenstorrent/jobs/5324902007"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 16-->0d |
 | Ambiq | Validation Summer Intern | Austin, Texas, United States | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 16-->0d |
