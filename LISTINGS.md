@@ -6,6 +6,10 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Ambiq | MCU Software Security Summer Intern | Dec 18 |
+| Marvell | Design Verification Intern - BS/MS - 2027 | Dec 18 |
+| Marvell | Digital IC Design Intern, BS - Summer 2027 | Dec 18 |
+| Marvell | Digital IC Design Intern, BS - Summer 2027 | Dec 18 |
 | Amazon | Software Development Engineer, SoC HAL | Dec 17 |
 | Ambiq | Digital Verification Engineer | Dec 17 |
 | Amazon | Formal Verification Engineer | Dec 17 |

@@ -8917,5 +8917,41 @@
     "url": "https://www.amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal",
     "board": "amazon",
     "date_added": "2026-12-17"
+  },
+  {
+    "company": "Ambiq",
+    "role": "MCU Software Security Summer Intern",
+    "location": "Austin, Texas, United States",
+    "type": "Summer 2027 Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
+    "board": "greenhouse_ambiqmicroinc",
+    "date_added": "2026-12-18"
+  },
+  {
+    "company": "Marvell",
+    "role": "Design Verification Intern - BS/MS - 2027",
+    "location": "Ottawa, Canada",
+    "type": "Summer 2027 Intern",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108",
+    "board": "workday_marvell",
+    "date_added": "2026-12-18"
+  },
+  {
+    "company": "Marvell",
+    "role": "Digital IC Design Intern, BS - Summer 2027",
+    "location": "Santa Clara, CA",
+    "type": "Summer 2027 Intern",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853",
+    "board": "workday_marvell",
+    "date_added": "2026-12-18"
+  },
+  {
+    "company": "Marvell",
+    "role": "Digital IC Design Intern, BS - Summer 2027",
+    "location": "Santa Clara, CA",
+    "type": "Summer 2027 Intern",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1",
+    "board": "workday_marvell",
+    "date_added": "2026-12-18"
   }
 ]
