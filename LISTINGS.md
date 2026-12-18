@@ -1002,6 +1002,12 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Meta | ASIC Design Engineer | Dec 18 |
+| Meta | ASIC Design Engineer | Dec 18 |
+| Teradyne | Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Dec 18 |
+| Teradyne | Analog and Mixed Signal ASIC Design Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Dec 18 |
+| MACOM | Analog / Mixed Signal IC Design Engineer | Dec 18 |
+| Mythic | Senior Silicon Emulation Engineer | Dec 18 |
 | AMD | SoC Physical Integration Engineer | Dec 17 |
 | AMD | FPGA Design Engineer | Dec 17 |
 | IBM | Entry level Hardware Developer - Austin, TX - 2027 | Dec 17 |
