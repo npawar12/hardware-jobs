@@ -19,9 +19,9 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
 | Ambiq | MCU Software Security Summer Intern | Austin, Texas, United States | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 18-->0d |
-| Marvell | Design Verification Intern - BS/MS - 2027 | Ottawa, Canada | Summer 2027 Intern | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 18-->0d |
-| ↳ | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 18-->0d |
-| ↳ | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 18-->0d |
+| Marvell | Design Verification Intern - BS/MS - 2027 | Ottawa, Canada | Summer 2027 Intern | 🔒 | <!--Dec 18-->0d |
+| ↳ | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 18-->0d |
+| ↳ | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Summer 2027 Intern | 🔒 | <!--Dec 18-->0d |
 | Amazon | Software Development Engineer, SoC HAL | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->1d |
 | Ambiq | Digital Verification Engineer | Austin, Texas, United States | Early Career | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4449037009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->1d |
 | Amazon | Formal Verification Engineer | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10502839/formal-verification-engineer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 17-->1d |
@@ -61,7 +61,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | OpenAI | Hardware Design Engineer, AI for Chip Design | San Francisco | Early Career | <a href="https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 4-->14d |
 | Astera Labs | Senior Design Verification Engineer (AI Fabric) | San Jose, California, United States | Early Career | <a href="https://job-boards.greenhouse.io/asteralabs/jobs/4754841005"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 3-->15d |
 | Hyannis Port Research | FPGA Design & Verification Engineer I | Needham, MA | Early Career | <a href="https://job-boards.greenhouse.io/hyannisportresearch/jobs/7860829003"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 3-->15d |
-| Amazon | HW DV Engineer, Silicon Validation, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10619170/hw-dv-engineer-silicon-validation-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 3-->15d |
+| Amazon | HW DV Engineer, Silicon Validation, Annapurna Labs | US, CA, Cupertino | Early Career | 🔒 | <!--Dec 3-->15d |
 | ↳ | Hardware Development Engineer, Amazon Leo Customer Terminal Hardware Team | US, WA, Redmond | Early Career | <a href="https://www.amazon.jobs/en/jobs/10619492/hardware-development-engineer-amazon-leo-customer-terminal-hardware-team"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 3-->15d |
 | ↳ | Senior FPGA Engineer, Wireless Test & Emulation Platforms, Amazon Leo MAC - KMM/RTI | US, CA, Sunnyvale | Early Career | <a href="https://www.amazon.jobs/en/jobs/10619659/senior-fpga-engineer-wireless-test-emulation-platforms-amazon-leo-mac-kmm-rti"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 3-->15d |
 | Cisco | ASIC Physical Design Developer | Vancouver, British Columbia, Canada | Early Career | 🔒 | <!--Dec 1-->17d |
@@ -155,7 +155,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | Amazon | Junior Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Nov 5-->43d |
 | ↳ | Design Verification Engineer, Amazon Leo | US, TX, Austin | Early Career | 🔒 | <!--Nov 5-->43d |
 | Ciena | Senior Digital ASIC Verification Engineer | Ottawa | Early Career | 🔒 | <!--Nov 4-->44d |
-| Texas Instruments | Digital Design Verification Engineering Intern | Santa Clara, CA, United States | Summer 2027 Intern | <a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019665"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 4-->44d |
+| Texas Instruments | Digital Design Verification Engineering Intern | Santa Clara, CA, United States | Summer 2027 Intern | 🔒 | <!--Nov 4-->44d |
 | Teledyne |  Hardware Design Test Coop | Canada - Waterloo, ON | Co-op | 🔒 | <!--Nov 4-->44d |
 | Intel | Physical Design Clocking Engineer | US, California, Santa Clara | Early Career | 🔒 | <!--Nov 4-->44d |
 | Amazon | Senior Engineer, SoC HAL | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10596233/senior-engineer-soc-hal"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Nov 4-->44d |
@@ -735,8 +735,8 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | NVIDIA | Senior DFT Engineer | US, CA, Santa Clara | Early Career | 🔒 | <!--Jul 21-->150d |
 | Altera | FPGA Development Tools Engineer | Toronto, Ontario, Canada | Early Career | 🔒 | <!--Jul 21-->150d |
 | Amazon | Software Development Engineer, AWS Hardware Engineering | US, WA, Seattle | Early Career | 🔒 | <!--Jul 21-->150d |
-| Optiver | FPGA Engineer Intern (Summer 2027 - Austin) | Austin, Texas, United States | Summer 2027 Intern | <a href="https://www.optiver.com/join-us/jobs/8641352002/?gh_jid=8641352002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 21-->150d |
-| ↳ | FPGA Engineer Intern (Summer 2027 - Chicago) | Chicago, Illinois, United States | Summer 2027 Intern | <a href="https://www.optiver.com/join-us/jobs/8402114002/?gh_jid=8402114002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 21-->150d |
+| Optiver | FPGA Engineer Intern (Summer 2027 - Austin) | Austin, Texas, United States | Summer 2027 Intern | 🔒 | <!--Jul 21-->150d |
+| ↳ | FPGA Engineer Intern (Summer 2027 - Chicago) | Chicago, Illinois, United States | Summer 2027 Intern | 🔒 | <!--Jul 21-->150d |
 | ↳ | Graduate FPGA Engineer (2027 Start - Austin) | Austin, Texas, United States | New Grad | 🔒 | <!--Jul 21-->150d |
 | ↳ | Graduate FPGA Engineer (2027 Start - Chicago) | Chicago, Illinois, United States | New Grad | <a href="https://www.optiver.com/join-us/jobs/8402079002/?gh_jid=8402079002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 21-->150d |
 | Teledyne | Hardware Design Engineer | US - Chestnut Ridge, NY | Early Career | 🔒 | <!--Jul 21-->150d |
