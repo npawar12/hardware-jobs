@@ -1006,6 +1006,11 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| IBM | Entry Level Hardware Developer 2027 -New York | Dec 19 |
+| IBM | Entry Level Hardware Developer 2027 -New York | Dec 19 |
+| Teradyne | Hardware Verification Engineer (Teradyne, Deer Park, IL) | Dec 19 |
+| Siemens EDA | Product Engineer - Tessent DFT | Dec 19 |
+| Siemens EDA | Product Engineer - Tessent DFT | Dec 19 |
 | Meta | ASIC Design Engineer | Dec 18 |
 | Meta | ASIC Design Engineer | Dec 18 |
 | Teradyne | Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Dec 18 |
