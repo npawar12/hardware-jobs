@@ -1022,6 +1022,8 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START linkedin -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Microsoft | Silicon Engineer - Design for Testability (DFT) | Redmond, WA | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557140559?utm_source=linkedin&domain=microsoft.com&source=linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 20-->0d |
+| ↳ | Silicon Validation Engineer | Redmond, WA | Early Career | <a href="https://apply.careers.microsoft.com/careers/job/1970393557140568?utm_source=linkedin&domain=microsoft.com&source=linkedin"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 20-->0d |
 | IBM | Entry Level Hardware Developer 2027 -New York | Poughkeepsie, NY | Early Career | <a href="https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=131201&source=SN_LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 19-->1d |
 | ↳ | Entry Level Hardware Developer 2027 -New York | Hopewell Junction, NY | Early Career | <a href="https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=131201&source=SN_LinkedIn"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 19-->1d |
 | Teradyne | Hardware Verification Engineer (Teradyne, Deer Park, IL) | Deer Park, IL | Early Career | <a href="https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-%28Teradyne%2C-Deer-Park%2C-IL%29-IL/1459954500/?utm_source=LINKEDIN&utm_medium=referrer"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 19-->1d |

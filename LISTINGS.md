@@ -1006,6 +1006,8 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Microsoft | Silicon Engineer - Design for Testability (DFT) | Dec 20 |
+| Microsoft | Silicon Validation Engineer | Dec 20 |
 | IBM | Entry Level Hardware Developer 2027 -New York | Dec 19 |
 | IBM | Entry Level Hardware Developer 2027 -New York | Dec 19 |
 | Teradyne | Hardware Verification Engineer (Teradyne, Deer Park, IL) | Dec 19 |
