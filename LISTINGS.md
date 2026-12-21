@@ -1006,6 +1006,12 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Google | Senior Hardware Engineer, AI for Board Design, Platforms Infrastructure Engineering | Dec 21 |
+| IBM | Entry Level Hardware Developer 2027 -Poughkeepsie, NY | Dec 21 |
+| Teradyne | Hardware Verification Engineer (Teradyne, Deer Park, IL) | Dec 21 |
+| Teradyne | Logic Design Intern, Summer 2027 (North Reading, MA) | Dec 21 |
+| MACOM | Analog / Mixed Signal IC Design Engineer | Dec 21 |
+| MACOM | Analog / Mixed Signal IC Design Engineer | Dec 21 |
 | Microsoft | Silicon Engineer - Design for Testability (DFT) | Dec 20 |
 | Microsoft | Silicon Validation Engineer | Dec 20 |
 | IBM | Entry Level Hardware Developer 2027 -New York | Dec 19 |
