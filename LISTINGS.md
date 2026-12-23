@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Amazon | FPGA Engineer, Amazon Leo for Government | Dec 22 |
 | Nokia | Jr. Hardware Engineer | Dec 22 |
 | Amazon | MLA Design Verification Engineer, Annapurna Labs | Dec 21 |
 | Ambiq | MCU Software Security Summer Intern | Dec 18 |

@@ -8971,5 +8971,14 @@
     "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43016",
     "board": "oracle_fa-evmr-saasfaprod1",
     "date_added": "2026-12-22"
+  },
+  {
+    "company": "Amazon",
+    "role": "FPGA Engineer, Amazon Leo for Government",
+    "location": "US, CA, Northridge",
+    "type": "Early Career",
+    "url": "https://www.amazon.jobs/en/jobs/10636265/fpga-engineer-amazon-leo-for-government",
+    "board": "amazon",
+    "date_added": "2026-12-22"
   }
 ]

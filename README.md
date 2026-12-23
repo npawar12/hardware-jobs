@@ -18,6 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Amazon | FPGA Engineer, Amazon Leo for Government | US, CA, Northridge | Early Career | <a href="https://www.amazon.jobs/en/jobs/10636265/fpga-engineer-amazon-leo-for-government"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 22-->0d |
 | Nokia | Jr. Hardware Engineer | Canada | Early Career | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43016"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 22-->0d |
 | Amazon | MLA Design Verification Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10633990/mla-design-verification-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 21-->1d |
 | Ambiq | MCU Software Security Summer Intern | Austin, Texas, United States | Summer 2027 Intern | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 18-->4d |
