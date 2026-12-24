@@ -1010,6 +1010,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| IBM | Hardware and Systems Developer Intern 2027 -Austin, TX | Dec 24 |
 | Teradyne | Hardware Engineering Intern, (Teradyne, Agoura Hills, CA) | Dec 23 |
 | Google | Senior Hardware Engineer, AI for Board Design, Platforms Infrastructure Engineering | Dec 21 |
 | IBM | Entry Level Hardware Developer 2027 -Poughkeepsie, NY | Dec 21 |
