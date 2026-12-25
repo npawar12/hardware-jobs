@@ -18,7 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
-| Analog Devices | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | Summer 2027 Intern | <a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 24-->0d |
+| Analog Devices | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | Summer 2027 Intern | 🔒 | <!--Dec 24-->0d |
 | Amazon | FPGA Engineer, Amazon Leo for Government | US, CA, Northridge | Early Career | <a href="https://www.amazon.jobs/en/jobs/10636265/fpga-engineer-amazon-leo-for-government"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 22-->2d |
 | Nokia | Jr. Hardware Engineer | Canada | Early Career | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43016"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 22-->2d |
 | Amazon | MLA Design Verification Engineer, Annapurna Labs | US, CA, Cupertino | Early Career | <a href="https://www.amazon.jobs/en/jobs/10633990/mla-design-verification-engineer-annapurna-labs"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 21-->3d |
