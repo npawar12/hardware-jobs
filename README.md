@@ -18,8 +18,8 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
-| Broadcom | Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | <a href="https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028388-1"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 25-->1d |
-| ↳ | IC Design Engineer | USA-CA San Jose Innovation Drive | Early Career | <a href="https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/IC-Design-Engineer_R028340"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 25-->1d |
+| Broadcom | Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->1d |
+| ↳ | IC Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->1d |
 | ↳ | Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->1d |
 | ↳ | Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->1d |
 | ↳ | DFT Quality & RMA Engineer | USA-TX-Austin - River Place B6 | Early Career | 🔒 | <!--Dec 25-->1d |
