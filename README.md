@@ -18,6 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
+| Cadence | Job Requisition: R57789 RTL2GDS IC Senior Design Engineer | SAN JOSE | Early Career | <a href="https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Job-Requisition--R57789-RTL2GDS-IC-Senior-Design-Engineer_R57791"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 27-->0d |
 | Broadcom | Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->2d |
 | ↳ | IC Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->2d |
 | ↳ | Physical Design Engineer | USA-CA San Jose Innovation Drive | Early Career | 🔒 | <!--Dec 25-->2d |

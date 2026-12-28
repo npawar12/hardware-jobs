@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Cadence | Job Requisition: R57789 RTL2GDS IC Senior Design Engineer | Dec 27 |
 | Broadcom | Physical Design Engineer | Dec 25 |
 | Broadcom | IC Design Engineer | Dec 25 |
 | Broadcom | Physical Design Engineer | Dec 25 |
