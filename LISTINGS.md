@@ -1017,6 +1017,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Teradyne | Design and Verification Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | Dec 31 |
 | Microsoft | Senior Silicon Engineer | Dec 28 |
 | IBM | Hardware Developer Intern 2027 -Tucson, AZ | Dec 28 |
 | Teradyne | Hardware Engineer (Memory Test Division) - San Jose, CA | Dec 28 |
