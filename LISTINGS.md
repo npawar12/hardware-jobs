@@ -6,6 +6,7 @@ Auto-generated compact index (Company / Role / Date). Diff this file over time t
 
 | Company | Role | Date |
 | --- | --- | --- |
+| Broadcom | IC Design Engineer | Jan 1 |
 | Amazon | Cloud Hardware Development Engineer intern, Summer 2027 | Dec 31 |
 | Amazon | Cloud Hardware Engineer, AWS - Early Career (2027) | Dec 31 |
 | Cadence | Job Requisition: R57789 RTL2GDS IC Senior Design Engineer | Dec 27 |
