@@ -18,7 +18,7 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 <!-- TABLE_START hardware -->
 | Company | Role | Location | Type | Apply | Age |
 | ------- | ---- | -------- | ---- | ----- | ---- |
-| Broadcom | IC Design Engineer | USA-CA San Jose Innovation Drive | Early Career | <a href="https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/IC-Design-Engineer_R028344"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jan 1-->0d |
+| Broadcom | IC Design Engineer | USA-CA San Jose Innovation Drive | Early Career | <a href="https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/IC-Design-Engineer_R028344"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jan 1-->1d |
 | Amazon | Cloud Hardware Development Engineer intern, Summer 2027 | US, WA, Seattle | Summer 2027 Intern | <a href="https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 31-->0d |
 | ↳ | Cloud Hardware Engineer, AWS - Early Career (2027) | US, WA, Seattle | Early Career | <a href="https://www.amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Dec 31-->0d |
 | Cadence | Job Requisition: R57789 RTL2GDS IC Senior Design Engineer | SAN JOSE | Early Career | 🔒 | <!--Dec 27-->0d |
