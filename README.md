@@ -999,9 +999,9 @@ Two automated tracks, both filtered by the same classifier ([`hw_classify.py`](.
 | ↳ | SOC Integration Engineer | Mountain View, CA | Early Career | 🔒 | <!--Jul 10-->0d |
 | OpenAI | Physical Design Engineer  | San Francisco | Early Career | 🔒 | <!--Jul 10-->0d |
 | ↳ | Senior RTL Engineer, Interconnect Design | San Francisco | Early Career | 🔒 | <!--Jul 10-->0d |
-| Optiver | FPGA Engineer | Chicago, Illinois, United States | Early Career | <a href="https://www.optiver.com/join-us/jobs/8375607002/?gh_jid=8375607002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->0d |
+| Optiver | FPGA Engineer | Chicago, Illinois, United States | Early Career | 🔒 | <!--Jul 10-->0d |
 | ↳ | FPGA Engineer | New York, New York | Early Career | 🔒 | <!--Jul 10-->0d |
-| ↳ | FPGA Engineer | Austin, Texas, United States | Early Career | <a href="https://www.optiver.com/join-us/jobs/8375550002/?gh_jid=8375550002"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->0d |
+| ↳ | FPGA Engineer | Austin, Texas, United States | Early Career | 🔒 | <!--Jul 10-->0d |
 | Pure Storage | Hardware Engineer | Santa Clara, California | Early Career | <a href="https://job-boards.greenhouse.io/purestorage/jobs/7902175"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->0d |
 | ↳ | PCIe Hardware Engineer, Systems | Santa Clara, California | Early Career | <a href="https://job-boards.greenhouse.io/purestorage/jobs/7890280"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->0d |
 | ↳ | Senior Hardware Design Engineer | Santa Clara, California | Early Career | <a href="https://job-boards.greenhouse.io/purestorage/jobs/7420631"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | <!--Jul 10-->0d |
